@@ -287,17 +287,19 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <tr><td><b>Ukraine advocates and foes</b></td><td>Varies by faction</td><td>Aid to Ukraine versus restraint</td><td>The online right is divided; Ukraine’s advocates have been courting conservatives directly.</td></tr>
   </table></div>
 
-  <h3>Diagram: label above, nodes below</h3>
-  <svg viewBox="0 0 320 240" role="img" aria-label="Label node above constituency nodes">
-    <rect x="20" y="14" width="280" height="40" rx="10" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/>
-    <text x="160" y="39" text-anchor="middle">Label: MAGA / America First</text>
-    <path class="st" d="M60 54L60 120M140 54L140 120M220 54L220 120M290 54L290 120"/>
-    <rect x="10" y="120" width="100" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="60" y="144" text-anchor="middle">Labour</text>
-    <rect x="100" y="120" width="80" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="140" y="144" text-anchor="middle">Capital</text>
-    <rect x="180" y="120" width="80" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="220" y="140" text-anchor="middle">Latino</text><text x="220" y="154" text-anchor="middle">men</text>
-    <rect x="260" y="120" width="54" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="287" y="140" text-anchor="middle">Foreign</text><text x="287" y="154" text-anchor="middle">policy</text>
-    <text x="160" y="195" text-anchor="middle">The lens asks which node decides</text>
-    <text x="160" y="213" text-anchor="middle">when the label and a node collide</text>
+  <h3>Diagram: what flows through the label</h3>
+  <svg viewBox="0 0 320 260" role="img" aria-label="Kapital, goods and services flow into the label; information flows out">
+    <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--acc)"/></marker></defs>
+    <path class="st" d="M160 40L160 12" marker-end="url(#ah)"/>
+    <text x="172" y="24">Information (out)</text>
+    <rect x="20" y="40" width="280" height="40" rx="10" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/>
+    <text x="160" y="65" text-anchor="middle">Label: MAGA / America First</text>
+    <path class="st" d="M55 138L55 84M160 138L160 84M265 138L265 84" marker-end="url(#ah)"/>
+    <rect x="10" y="140" width="90" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="55" y="165" text-anchor="middle">Kapital</text>
+    <rect x="115" y="140" width="90" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="160" y="165" text-anchor="middle">Goods</text>
+    <rect x="220" y="140" width="90" height="40" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="265" y="165" text-anchor="middle">Services</text>
+    <text x="265" y="198" text-anchor="middle">foreign services,</text><text x="265" y="213" text-anchor="middle">people</text>
+    <text x="160" y="246" text-anchor="middle">Inbound: Kapital, goods, services. Outbound: information.</text>
   </svg>
 
   <h3>Autoimmune: the label attacks its own recruits</h3>
