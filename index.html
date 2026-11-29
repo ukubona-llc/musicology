@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>José Rodríguez Alvira — A Like Mind</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2314213d'/%3E%3Cpath d='M50 12L73 80 12 38H88L27 80Z' fill='none' stroke='%23fca311' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#faf8f3;--fg:#1c1b19;--mut:#6b675e;--card:#fff;--line:#ddd7c8;--acc:#b4540a;--acc2:#14213d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12110f;--fg:#ece8dd;--mut:#a39d8e;--card:#1b1a17;--line:#35322b;--acc:#fca311;--acc2:#e5e5e5}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12110f;--fg:#ece8dd;--mut:#a39d8e;--card:#1b1a17;--line:#35322b;--acc:#fca311;--acc2:#e5e5e5}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Georgia,'Times New Roman',serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--acc);text-decoration:none}
+.brand b{font:600 15px/1.2 system-ui,sans-serif;color:var(--fg);letter-spacing:.02em}
+.logo{width:40px;height:40px;animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.logo{animation:none}}
+.tools{display:flex;gap:8px;align-items:center;position:relative}
+button.ic{width:40px;height:40px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;cursor:pointer;display:grid;place-items:center;font-size:18px}
+button.ic:hover{border-color:var(--acc)}
+.waffle{display:grid;grid-template-columns:repeat(3,6px);gap:4px}
+.waffle i{width:6px;height:6px;border-radius:2px;background:var(--fg)}
+#menu{position:absolute;top:48px;right:0;width:260px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:none;grid-template-columns:repeat(3,1fr);gap:6px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+#menu.open{display:grid}
+#menu a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border-radius:10px;text-decoration:none;color:var(--fg);font:12px system-ui,sans-serif;text-align:center}
+#menu a:hover{background:var(--bg)}
+#menu a span{font-size:22px}
+main{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:.3em 0 .2em}
+h2{font-size:1.6rem;margin:2.4em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{font:600 .95rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:1.6em 0 .3em}
+.lede{font-size:1.2rem;color:var(--mut)}
+a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0}
+.links{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.links a{display:block;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.links a:hover{border-color:var(--acc)}
+.links small{display:block;color:var(--mut);font:13px/1.4 system-ui,sans-serif}
+.links b{font:600 15px system-ui,sans-serif;color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font:15px/1.5 system-ui,sans-serif;min-width:480px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card);color:var(--acc)}
+.vid{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.box{border:2px solid var(--acc);border-radius:10px;padding:12px 16px;margin:12px 0;font:600 1.05rem/1.5 ui-monospace,Menlo,monospace;text-align:center}
+.three{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.three div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font:15px/1.5 system-ui,sans-serif}
+.three b{color:var(--acc);display:block;margin-bottom:4px}
+svg text{font:13px system-ui,sans-serif;fill:var(--fg)}
+svg .st{stroke:var(--acc);fill:none;stroke-width:2;stroke-linejoin:round}
+svg .ring{stroke:var(--line);fill:none;stroke-width:1}
+svg .dot{fill:var(--acc)}
+.fig{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding:30px 20px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top" aria-label="Home">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6L75.9 85.6 8.2 36.4H91.8L24.1 85.6Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg>
+    <b>Alvira · A Like Mind</b>
+  </a>
+  <div class="tools">
+    <button class="ic" id="theme" aria-label="Toggle light or dark">◐</button>
+    <button class="ic" id="wf" aria-label="Sections" aria-expanded="false"><span class="waffle"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+    <nav id="menu">
+      <a href="#about"><span>🎼</span>Why</a>
+      <a href="#proof"><span>📖</span>BWV 846</a>
+      <a href="#watch"><span>▶️</span>Watch</a>
+      <a href="#audit"><span>⚖️</span>Audit</a>
+      <a href="#pentad"><span>⭐</span>Pentad</a>
+      <a href="#links"><span>🔗</span>Links</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <p class="lede" style="margin-bottom:0">A celebration, and a long commitment</p>
+  <h1>José Rodríguez Alvira</h1>
+  <p class="lede">A like-minded fellow, found by way of a Bach prelude.</p>
+
+  <h2 id="about">Why this page exists</h2>
+  <p>I ran into José Rodríguez Alvira through his analysis of Bach’s C major Prelude, BWV 846. That article is what convinced me we think alike: harmony as an engine you can hear, not just a row of chord symbols. I have subscribed to his channel, and over the rest of our lifetimes I mean to work through it, one video at a time.</p>
+  <p>His composer profile is held by the American Composers Alliance, and his teaching lives on YouTube. Everything below points back to those sources.</p>
+
+  <h2 id="proof">The article that did it</h2>
+  <div class="card">
+    <b><a href="https://www.teoria.com/en/articles/2017/BWV846/" target="_blank" rel="noopener">BWV 846 — teoria.com</a></b><br>
+    His reading of the Prelude in C major. The point of contact for me: a rootless, ii⁷-type reading of the upper structures competes with his tonic-major-seventh reading, and both deserve a serious hearing.
+  </div>
+
+  <h2 id="watch">Start here</h2>
+  <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/8USAs510ZrA" title="José Rodríguez Alvira on YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">If the player does not load, <a href="https://www.youtube.com/watch?v=8USAs510ZrA" target="_blank" rel="noopener">open it on YouTube</a>.</p>
+
+  <h2 id="audit">The audit, locked in</h2>
+  <p>Three audits (Claude, Gemini, ChatGPT) converged on one point. The cleanest separation so far splits what had been collapsed into three propositions.</p>
+  <div class="three">
+    <div><b>1 · Chord identity</b>What notes are sounding?</div>
+    <div><b>2 · Harmonic function</b>Where does the chord point?</div>
+    <div><b>3 · Voice-leading</b>Where do individual voices resolve?</div>
+  </div>
+  <h3>Bars 25–28 over the G pedal</h3>
+  <p>The pedal does not automatically reverse harmonic function. Bar 25 is I⁶₄, a cadential six-four; bar 26 is Vsus; bar 27 is V⁷; bar 28 is II♭9(11). E→D and C→B are decisive, so the six-four resolves into V and does not arrive as I. <b>Retire “retrograde functional progression” for these bars.</b></p>
+  <p>What survives is stronger: Bach separates harmonic identity from bass motion. The bass refuses to participate and G stays invariant, while the upper voices transform harmonically. Vertically: I⁶₄ → Vsus → V⁷ → II♭9. Horizontally: each voice pursues its own path, including the rising D–E–F–F♯–G. The pedal is a fixed reference against which harmonic identities become mobile.</p>
+  <div class="scroll"><table>
+    <tr><th>Evidence</th><th>Significance</th></tr>
+    <tr><td>Bars 5–13</td><td>Transposition of the same harmonic engine</td></tr>
+    <tr><td>Bars 7–11 / 15–19</td><td>Exact fifth-related recurrence</td></tr>
+    <tr><td>Bars 8–9 / 16–17</td><td>Rootless upper structures</td></tr>
+    <tr><td>Bars 14 / 6</td><td>Alteration within recurring architecture</td></tr>
+    <tr><td>Bars 24–31</td><td>Extended G pedal with changing upper structures</td></tr>
+    <tr><td>Bars 33–35</td><td>Explicit ii–V–I restoration</td></tr>
+  </table></div>
+  <div class="box">ii⁷ → V⁷ → I &nbsp;·&nbsp; the engine</div>
+  <div class="box">Over G, bars 24–31: names I → V → II, resolutions forward</div>
+  <div class="box">Bach separates harmonic identity from bass motion</div>
+  <p style="text-align:center"><b>Invariance. Omission. Separation.</b> Not retrograde.</p>
+  <p>Alvira’s tonic-major-seventh reading stays on the table as a legitimate competing reading. The test is which reading the surrounding voice-leading explains better; in 8→9 and 16→17, where the top four voices stay frozen while only the bass steps down, the rootless reading wins. Chopin and the Air remain open for their own score-level audits.</p>
+
+  <h2 id="pentad">Pentadic views</h2>
+  <h3>Table: the encounter</h3>
+  <div class="scroll"><table>
+    <tr><th>Term</th><th>In this story</th></tr>
+    <tr><td><b>Act</b></td><td>Reading BWV 846 as an engine: identity separated from bass motion</td></tr>
+    <tr><td><b>Scene</b></td><td>Bars 1–35 of the Prelude; the G pedal of bars 24–31</td></tr>
+    <tr><td><b>Agent</b></td><td>Bach, Alvira, and the listener who hears rootless structures</td></tr>
+    <tr><td><b>Agency</b></td><td>Voice-leading, rootless ii⁷/ii⁹ voicings, the three-way separation</td></tr>
+    <tr><td><b>Purpose</b></td><td>To hear the engine, not merely read the chord symbols</td></tr>
+  </table></div>
+
+  <div class="fig">
+    <div>
+      <h3>Figure: the pentagram</h3>
+      <svg viewBox="0 0 320 320" role="img" aria-label="Pentadic figure">
+        <path class="st" d="M160 40L230.5 257.1 45.9 122.9H274.1L89.5 257.1Z"/>
+        <circle class="dot" cx="160" cy="40" r="6"/><circle class="dot" cx="274.1" cy="122.9" r="6"/><circle class="dot" cx="230.5" cy="257.1" r="6"/><circle class="dot" cx="89.5" cy="257.1" r="6"/><circle class="dot" cx="45.9" cy="122.9" r="6"/>
+        <text x="160" y="26" text-anchor="middle">Act</text>
+        <text x="282" y="118">Scene</text>
+        <text x="238" y="278">Agent</text>
+        <text x="60" y="278" text-anchor="middle">Agency</text>
+        <text x="38" y="118" text-anchor="end">Purpose</text>
+      </svg>
+      <p style="font:14px system-ui,sans-serif;color:var(--mut)">Each term links only to its non-adjacent partners, the same star as the logo.</p>
+    </div>
+    <div>
+      <h3>Diagram: three audits, one core</h3>
+      <svg viewBox="0 0 320 320" role="img" aria-label="Diagram of audits converging">
+        <circle class="ring" cx="160" cy="170" r="110"/>
+        <circle class="dot" cx="160" cy="60" r="7"/><text x="160" y="46" text-anchor="middle">Claude: split the claims</text>
+        <circle class="dot" cx="255" cy="225" r="7"/><text x="300" y="250" text-anchor="end">ChatGPT: thesis</text>
+        <circle class="dot" cx="65" cy="225" r="7"/><text x="20" y="250">Gemini: language</text>
+        <path class="st" d="M160 60L160 170M255 225L160 170M65 225L160 170"/>
+        <circle cx="160" cy="170" r="30" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/>
+        <text x="160" y="166" text-anchor="middle">verified</text><text x="160" y="182" text-anchor="middle">core</text>
+      </svg>
+    </div>
+  </div>
+
+  <h2 id="links">Sources and the long road ahead</h2>
+  <div class="links">
+    <a href="https://www.teoria.com/en/articles/2017/BWV846/" target="_blank" rel="noopener"><b>BWV 846 article</b><small>teoria.com: the reading that convinced me</small></a>
+    <a href="https://www.youtube.com/@joserodriguezalvira1151/videos" target="_blank" rel="noopener"><b>YouTube channel</b><small>Subscribed. The lifetime reading list.</small></a>
+    <a href="https://www.youtube.com/watch?v=8USAs510ZrA" target="_blank" rel="noopener"><b>Featured video</b><small>Embedded above</small></a>
+    <a href="https://www.americancomposers.org/composers/jose-rodriguez-alvira" target="_blank" rel="noopener"><b>Composer profile</b><small>American Composers Alliance</small></a>
+  </div>
+</main>
+<footer>Pentadic, rotating once per 120 seconds. Next up: the Air or Chopin?</footer>
+
+<script>
+(function(){
+  var r=document.documentElement,t=document.getElementById('theme'),w=document.getElementById('wf'),m=document.getElementById('menu');
+  try{var s=localStorage.getItem('theme');if(s)r.setAttribute('data-theme',s)}catch(e){}
+  t.addEventListener('click',function(){
+    var cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var n=cur==='dark'?'light':'dark';r.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n)}catch(e){}
+  });
+  w.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');w.setAttribute('aria-expanded',o)});
+  m.addEventListener('click',function(){m.classList.remove('open')});
+  document.addEventListener('click',function(){m.classList.remove('open')});
+})();
+</script>
+</body>
+</html>
