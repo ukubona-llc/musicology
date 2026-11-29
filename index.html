@@ -80,6 +80,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#illusion"><span>🎩</span>Illusion</a>
       <a href="#gospel"><span>🎹</span>Gospel</a>
       <a href="#audits"><span>🔍</span>Reception</a>
+      <a href="#capstone"><span>🏛️</span>Capstone</a>
       <a href="#links"><span>🔗</span>Links</a>
     </nav>
   </div>
@@ -423,6 +424,51 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <div><b>Correlated checks</b>Claude, Gemini and ChatGPT agreeing on a core is useful, but all three are language models and share failure modes. The independent checks are the score itself, human theorists such as Alvira, and the films.</div>
   </div>
   <p><b>Still open:</b> the claim that Alvira and I think alike rests on one article. The test is his channel: where his tonic-major-seventh reading and my rootless ii reading differ, which explains the voice-leading better? Gemini’s question stands, and my pick is still the Air first.</p>
+
+  <h2 id="capstone">Capstone: the pentad as an operating system</h2>
+  <p>The page has moved from a theory of intelligence to an architecture for deploying it on behalf of clients. The five terms stop being a way to read Bach, Renoir or a life and become the stages of a working system, with the client as principal and the language model as one component, not the principal.</p>
+
+  <h3>Table: the client-facing architecture</h3>
+  <div class="scroll"><table>
+    <tr><th>Stage</th><th>Form</th><th>The question it asks</th></tr>
+    <tr><td><b>I · Principal</b></td><td>Prompt<sub>ti</sub></td><td>What does the client want? What are their interiority, objective, constraint and timescale?</td></tr>
+    <tr><td><b>II · Routing</b></td><td>Router<sub>tij</sub></td><td>Which representations, pathways, resources and information channels get activated?</td></tr>
+    <tr><td><b>III · Scale</b></td><td>Scale(Agent<sub>tijk</sub>, Gamete<sub>tijk</sub>)</td><td>Which agents and reusable capabilities are deployed, at what granularity, and how do they combine, reproduce, specialize and compete?</td></tr>
+    <tr><td><b>IV · Collisions</b></td><td>Collisions(Milieu<sub>t</sub>, A<sub>ti</sub>, R<sub>tij</sub>, A<sub>tijk</sub>, Γ<sub>tijk</sub>)</td><td>What happens when agents, representations, principal and environment meet? Where do predictions hit friction?</td></tr>
+    <tr><td><b>V · Allocation</b></td><td>Allocation(Budget<sub>t</sub>, Payoff<sub>t+τ</sub>, Survival<sub>t+τ</sub>, Graveyard<sub>t</sub>, Unknown<sub>t</sub>)</td><td>What gets funded, retained, abandoned or left unresolved? What survives long enough to inform the next iteration?</td></tr>
+    <tr><td><b>I′ · Learning</b></td><td>The loop closing</td><td>The outcome of V rewrites the principal’s next prompt and the next routing.</td></tr>
+  </table></div>
+
+  <h3>Diagram: one pass of the loop</h3>
+  <svg viewBox="0 0 380 280" role="img" aria-label="Five stages in sequence with a learning loop and the milieu entering at collisions">
+    <defs><marker id="ah2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--acc)"/></marker></defs>
+    <rect x="110" y="10" width="150" height="38" rx="8" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="185" y="26" text-anchor="middle">I · Principal</text><text x="185" y="41" text-anchor="middle">Prompt</text>
+    <rect x="110" y="64" width="150" height="38" rx="8" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="185" y="80" text-anchor="middle">II · Routing</text><text x="185" y="95" text-anchor="middle">Router</text>
+    <rect x="110" y="118" width="150" height="38" rx="8" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="185" y="134" text-anchor="middle">III · Scale</text><text x="185" y="149" text-anchor="middle">Agent, Gamete</text>
+    <rect x="110" y="172" width="150" height="38" rx="8" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="185" y="188" text-anchor="middle">IV · Collisions</text><text x="185" y="203" text-anchor="middle">where reality enters</text>
+    <rect x="110" y="226" width="150" height="38" rx="8" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="185" y="242" text-anchor="middle">V · Allocation</text><text x="185" y="257" text-anchor="middle">fund, keep, bury</text>
+    <path class="st" d="M185 48L185 62M185 102L185 116M185 156L185 170M185 210L185 224" marker-end="url(#ah2)"/>
+    <path class="st" d="M110 245L50 245L50 29L108 29" marker-end="url(#ah2)"/>
+    <text x="58" y="135">I′</text><text x="58" y="150">learning</text>
+    <rect x="290" y="172" width="80" height="38" rx="8" fill="none" stroke="var(--line)" stroke-width="2"/><text x="330" y="195" text-anchor="middle">Milieu</text>
+    <path class="st" d="M290 191L262 191" marker-end="url(#ah2)"/>
+  </svg>
+
+  <h3>Three things the formulation gets right</h3>
+  <div class="three">
+    <div><b>1 · Scale is explicit</b>III is not merely one agent calling another. It scales intelligence across nested levels, and the gamete is a reusable unit of capability that recombines into new agents and configurations. It scales the capacity to generate configurations, not just inference.</div>
+    <div><b>2 · Collisions are where reality enters</b>Agents can agree with one another and still be wrong about the world. The milieu is not another agent; it is where representations and actions meet consequences, exposing model error, friction, competing objectives and unknowns.</div>
+    <div><b>3 · Allocation makes it consequential</b>Without V you have an elaborate intelligence generator; with V you have an economic and evolutionary system. Budgets are finite, some pathways survive, others go to the graveyard, and unknowns stay visible instead of being converted into certainty.</div>
+  </div>
+
+  <h3>The product thesis</h3>
+  <p>The Gospel University banner is a useful analogy. Braithwaite’s promise is not more chords but more harmonic routes. The apps make the same promise at larger scale: not just answers, but an expanded set of routes through an increasingly complex world. That is the difference between a chatbot and a digital operating environment. One architecture could serve an individual, a family network, an enterprise, a regulator or a long-horizon planner without pretending they share an objective, because the principal in I changes while the five stages do not.</p>
+  <div class="box">The client is the principal, not the language model</div>
+
+  <h3>Status and open items</h3>
+  <p><b>Status:</b> proposed, not audited. The architecture is a design, and none of its commercial claims has been tested against a client yet.</p>
+  <p><b>Open notation question:</b> in IV, what is A<sub>ti</sub>? It carries the principal’s indices, so it is probably the principal as actor, meaning what the client actually does, as against Prompt<sub>ti</sub>, what the client says they want. If so, writing it as P<sub>ti</sub> keeps it distinct from the agents’ A<sub>tijk</sub>, and the gap between prompt and action becomes a collision source in its own right. Decide this before implementation.</p>
+  <p><b>Tests before building:</b> can each stage’s inputs and outputs be typed? Does a collision log change the next allocation compared with a run that ignores collisions? Does the system report its unknowns, or quietly resolve them?</p>
 
   <h2 id="links">Sources and the long road ahead</h2>
   <div class="links">
