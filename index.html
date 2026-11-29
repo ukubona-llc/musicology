@@ -490,22 +490,27 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <tr><td><b>V</b></td><td>Allocating</td><td>The delta: some channels carry the flow, some silt up, and some marsh stays unmapped</td></tr>
     <tr><td><b>I′</b></td><td>Learning</td><td>Rain: outcomes evaporate and return to the source</td></tr>
   </table></div>
-  <svg viewBox="0 0 400 300" role="img" aria-label="A river from source to delta with a rain loop back to the source">
+  <svg viewBox="0 0 400 300" role="img" aria-label="The Nile oriented south to north: source at the bottom, delta at the top, rain loop returning to the source">
     <defs><marker id="ah3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--acc)"/></marker></defs>
-    <path class="st" d="M180 20C150 60 210 90 180 120C150 150 210 170 180 190"/>
-    <path class="st" d="M110 96Q150 108 180 120M120 140Q150 135 180 120"/>
-    <path class="st" d="M180 190Q180 225 250 268"/><path class="st" d="M180 190L180 268"/>
-    <path d="M180 190Q180 225 110 268" fill="none" stroke="var(--mut)" stroke-width="2" stroke-dasharray="5 4"/>
-    <circle class="dot" cx="180" cy="20" r="6"/><circle class="dot" cx="180" cy="74" r="6"/><circle class="dot" cx="180" cy="120" r="6"/><circle class="dot" cx="180" cy="159" r="6"/><circle class="dot" cx="180" cy="190" r="6"/>
-    <text x="200" y="24">I Prompting (source)</text>
-    <text x="200" y="78">II Routing</text>
-    <text x="200" y="126">III Scaling</text>
-    <text x="200" y="163">IV Generalizing</text>
-    <text x="200" y="194">V Allocating</text>
-    <text x="110" y="286" text-anchor="middle">buried</text><text x="180" y="286" text-anchor="middle">kept</text><text x="250" y="286" text-anchor="middle">funded</text>
-    <path class="st" d="M250 268L360 268L360 20L196 20" marker-end="url(#ah3)"/>
-    <text x="366" y="140">I′</text><text x="366" y="155">rain</text>
+    <g transform="translate(0,300) scale(1,-1)">
+      <path class="st" d="M180 20C150 60 210 90 180 120C150 150 210 170 180 190"/>
+      <path class="st" d="M110 96Q150 108 180 120M120 140Q150 135 180 120"/>
+      <path class="st" d="M180 190Q180 225 250 268"/><path class="st" d="M180 190L180 268"/>
+      <path d="M180 190Q180 225 110 268" fill="none" stroke="var(--mut)" stroke-width="2" stroke-dasharray="5 4"/>
+      <circle class="dot" cx="180" cy="20" r="6"/><circle class="dot" cx="180" cy="74" r="6"/><circle class="dot" cx="180" cy="120" r="6"/><circle class="dot" cx="180" cy="159" r="6"/><circle class="dot" cx="180" cy="190" r="6"/>
+      <path class="st" d="M250 268L360 268L360 20L196 20" marker-end="url(#ah3)"/>
+    </g>
+    <text x="12" y="20">N</text><text x="12" y="292">S</text>
+    <text x="200" y="106">V Allocating</text>
+    <text x="200" y="137">IV Generalizing</text>
+    <text x="200" y="174">III Scaling</text>
+    <text x="200" y="222">II Routing</text>
+    <text x="200" y="276">I Prompting (source)</text>
+    <text x="110" y="14" text-anchor="middle">buried</text><text x="180" y="14" text-anchor="middle">kept</text><text x="250" y="14" text-anchor="middle">funded</text>
+    <text x="366" y="145">I′</text><text x="366" y="160">rain</text>
   </svg>
+
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Oriented as the Nile runs, south to north: the source in Busoga at the bottom, the delta at the Mediterranean at the top, and the rain returning from the north to the south.</p>
 
   <h3>Why a river, and what else a client app could be</h3>
   <p>Other metaphors are available: a pipeline, a funnel, a ledger, a conversation, a voyage. The river has three advantages over them. It runs without a central planner, because direction comes from the terrain. It branches and merges, which a funnel and a pipeline do not. And constructal law says why such architectures form: flow systems evolve channels that ease flow, rerouting around an obstacle when a channel saturates. That matches the working definition of intelligence on this page, in which an obstacle is something you route around. The abandoned channels in the delta are the graveyard, the unmapped marsh is the unknown, and rain closes the loop.</p>
