@@ -56,6 +56,7 @@ svg .st{stroke:var(--acc);fill:none;stroke-width:2;stroke-linejoin:round}
 svg .ring{stroke:var(--line);fill:none;stroke-width:1}
 svg .dot{fill:var(--acc)}
 .fig{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.ok{color:var(--acc);font-weight:600}.open{opacity:.9}
 footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding:30px 20px}
 </style>
 </head>
@@ -74,6 +75,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#watch"><span>▶️</span>Watch</a>
       <a href="#audit"><span>⚖️</span>Audit</a>
       <a href="#pentad"><span>⭐</span>Pentad</a>
+      <a href="#open"><span>🧭</span>Open terms</a>
       <a href="#links"><span>🔗</span>Links</a>
     </nav>
   </div>
@@ -161,6 +163,49 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       </svg>
     </div>
   </div>
+
+  <h2 id="open">The pentad, opened</h2>
+  <p>So far one term of the pentad has been locked down, and well. The other four, and the variants piled on them, are still open. This tab introduces them as an audit checklist for the lifetime ahead.</p>
+  <div class="scroll"><table>
+    <tr><th>Term</th><th>Question</th><th>Status</th></tr>
+    <tr><td><b>I · Audience / Experiential</b></td><td>What does a listener hear in bars 24–31? When is I⁶₄ heard as tonic, and when as cadential delay? The Berklee gospel ear, the conservatory ear and the naive ear hear different engines.</td><td>Missing</td></tr>
+    <tr><td><b>II · Bach / Science</b></td><td>The engine ii⁷ → V⁷ → I. Invariance, Omission, Separation. Alvira cited as prior work.</td><td class="ok">Verified core</td></tr>
+    <tr><td><b>III · Mozart / Dynamics</b></td><td>How does the engine move through people? Where does Così, Don Giovanni or Figaro show token-swap, mask-swap and role-swap? Why do names run I → V → II while resolutions run forward?</td><td>Missing</td></tr>
+    <tr><td><b>IV · Ludwig / Art</b></td><td>Who makes the form that lets you see the engine? A machine that runs forwards, holds still and loses its root while staying the same machine is an aesthetic claim. This page’s star, rotating once per 120 seconds, is a small instance.</td><td>Missing</td></tr>
+    <tr><td><b>V · Renoir / Life</b></td><td>Rules of the Game: cape, coat and uniform as tokens. Who wears what, and who pays when the mask is mistaken for the face? The ledger records bodies, not masks.</td><td>Touched, not audited</td></tr>
+  </table></div>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Score note for II: music21 omits bar 26, so it was rebuilt from Mutopia.</p>
+
+  <div class="fig">
+    <div>
+      <h3>Figure: five terms, one self</h3>
+      <svg viewBox="0 0 320 320" role="img" aria-label="Five pentad terms around self-criticism">
+        <path class="st" d="M160 40L230.5 257.1 45.9 122.9H274.1L89.5 257.1Z"/>
+        <circle class="dot" cx="160" cy="40" r="6"/><circle class="dot" cx="274.1" cy="122.9" r="6"/><circle class="dot" cx="230.5" cy="257.1" r="6"/><circle class="dot" cx="89.5" cy="257.1" r="6"/><circle class="dot" cx="45.9" cy="122.9" r="6"/>
+        <text x="160" y="26" text-anchor="middle">I Audience</text>
+        <text x="282" y="118">II Bach</text>
+        <text x="238" y="278">III Mozart</text>
+        <text x="82" y="278" text-anchor="middle">IV Ludwig</text>
+        <text x="38" y="118" text-anchor="end">V Renoir</text>
+        <circle cx="160" cy="170" r="26" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/>
+        <text x="160" y="174" text-anchor="middle">self</text>
+      </svg>
+    </div>
+    <div>
+      <h3>Variants still open</h3>
+      <div class="card" style="margin-top:0">
+        <b>Air, BWV 1068:</b> F♯ prism, Phrygian descent, arrest on B. Described, not audited.<br>
+        <b>Chopin, Op. 28 No. 4:</b> chromatic descent, C♯° as temporal space, arrest on B. Described, not audited.<br>
+        <b>Mozart and Renoir mirror:</b> elegant bypass versus who pays. Asserted, not shown scene by scene.<br>
+        <b>Common denominator:</b> Invariance, Omission, Separation. Holds for BWV 846, untested for the other two.
+      </div>
+    </div>
+  </div>
+
+  <h3>The missing center: self-criticism</h3>
+  <p>The self-criticism pentad is I + II + III + IV + V turned back on the person doing the pentad: the self as audience, the mechanism by which a label becomes a function and a function becomes identity, how a bypass becomes a trap, how criticism is made, and who pays when the mask is mistaken for the face. Its long horizon runs 2003–2026. The question it asks is whether a life can be audited the way a prelude was: identity, function and voice-leading.</p>
+  <div class="links"><a href="https://ukubona-llc.github.io/self-criticism/" target="_blank" rel="noopener"><b>Self-criticism pentad</b><small>ukubona-llc.github.io/self-criticism</small></a></div>
+  <p><b>Order of work:</b> the Air, then Chopin, then Renoir scene by scene, then the self-criticism pentad read back through all five.</p>
 
   <h2 id="links">Sources and the long road ahead</h2>
   <div class="links">
