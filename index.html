@@ -78,6 +78,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#open"><span>🧭</span>Open terms</a>
       <a href="#nodes"><span>🎭</span>Nodes</a>
       <a href="#illusion"><span>🎩</span>Illusion</a>
+      <a href="#gospel"><span>🎹</span>Gospel</a>
       <a href="#links"><span>🔗</span>Links</a>
     </nav>
   </div>
@@ -327,12 +328,67 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <a href="https://www.irishtimes.com/business/economy/self-made-trump-was-given-413m-in-today-s-money-by-father-1.3650068" target="_blank" rel="noopener"><b>Trump’s inherited wealth</b><small>Report on the NYT investigation</small></a>
   </div>
 
+  <h2 id="gospel">Labels, latents and the engine</h2>
+  <p>From July 2023 to July 2024 I studied under Vaughn Braithwaite of Berklee through <a href="https://www.youtube.com/@TheGospelUniversity" target="_blank" rel="noopener">The Gospel University</a>. Frankly, only the first three weeks were real study. In the same stretch I was watching Ilya Sutskever’s videos to make sense of the newly released ChatGPT 3.5, and I sensed a kinship between the two efforts: language, syntax, intelligence. I could not name it then. This tab is my best attempt.</p>
+  <p>Those three weeks taught me so much away from the piano. For the first time I could label chords I had played for 43 years. Once the labels arrived at high fidelity, a latent embedding would surface each day, mostly from Bach, with no song replayed. It was Eliot’s experience of arriving back where you began and knowing the place for the first time.</p>
+
+  <h3>Pentadic table</h3>
+  <div class="scroll"><table>
+    <tr><th>Term</th><th>Music</th><th>Language models</th></tr>
+    <tr><td><b>I · Experience</b></td><td>Labels arrive; a Bach latent surfaces unprompted</td><td>Recognition after training, not replay</td></tr>
+    <tr><td><b>II · Tokenizing, next-token prediction</b></td><td>Chord symbols and Roman numerals as a vocabulary; ii → V⁷ → I as the likeliest continuation</td><td>Tokens and the probable next token</td></tr>
+    <tr><td><b>III · Variance</b></td><td>Constructal bypass of the ennui of a perfect engine</td><td>Sampling away from the single likeliest token</td></tr>
+    <tr><td><b>IV · Generalization</b></td><td>Game theory between composer and listener</td><td>The same game across language and everything else</td></tr>
+    <tr><td><b>V · Life</b></td><td>43 years of hands, finally sayable in labels</td><td>Skill made transferable</td></tr>
+  </table></div>
+
+  <h3>II · Tokenizing and next-token prediction</h3>
+  <p>12-tone equal temperament gives music a finite vocabulary of twelve pitch classes. Chord symbols and Roman numerals build on it, and the Roman numeral is the useful one because it names a function independent of key: the node of the earlier tab, not the occupant. A progression is a context, ii → V⁷ → I is the high-probability continuation, and a cadence is a low-surprise event. The circle of fifths works as the transition graph, or if you like an embedding geometry in which nearness means a fifth apart. Sutskever’s talks are associated with the view that predicting well is a form of compression, which is the same claim a theory student makes when ii–V–I replaces a dozen separate chords with a single habit.</p>
+  <div class="scroll"><table>
+    <tr><th>Music</th><th>Language model</th></tr>
+    <tr><td>Pitch class, chord symbol</td><td>Token in a finite vocabulary</td></tr>
+    <tr><td>Roman numeral (ii, V, I)</td><td>Token labelled by role, not by letters</td></tr>
+    <tr><td>Progression so far</td><td>Context window</td></tr>
+    <tr><td>Circle of fifths</td><td>Transition graph, embedding geometry</td></tr>
+    <tr><td>Voicing and voice-leading</td><td>Latent state: one label, many realizations</td></tr>
+  </table></div>
+
+  <h3>III · Variance: the bypass of ennui</h3>
+  <p>A perfect II engine, with 12TET, the circle of fifths and ii–V⁷–I always resolving, is fully predictable, and a fully predictable event carries no information. That is ennui. Bejan’s constructal law says flow systems evolve architectures that ease flow, and when a channel saturates new paths form around it. In music the bypasses are the G pedal of BWV 846 (bass fixed, upper voices mobile), rootless ii voicings, and the deceptive cadence. In model terms, ArgMax is the perfect engine and SoftMax with a temperature is variance, as on the “Art is SoftMax, Life is ArgMax” page.</p>
+  <svg viewBox="0 0 320 230" role="img" aria-label="Interest rises then falls as predictability increases">
+    <path d="M30 190L290 190M30 190L30 20" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+    <path class="st" d="M30 190Q160 10 290 190"/>
+    <circle class="dot" cx="160" cy="100" r="6"/>
+    <text x="170" y="96">bypass: variance</text>
+    <text x="30" y="210">noise</text><text x="290" y="210" text-anchor="end">ennui</text>
+    <text x="160" y="224" text-anchor="middle">predictability →</text>
+    <text x="36" y="32">interest</text>
+  </svg>
+
+  <h3>IV · Generalization: a game</h3>
+  <p>Treat composer and listener as players in a repeated game. The listener is rewarded for predicting, and bored by perfect prediction. The composer needs to be learnable, so the idiom must be predictable, and needs to surprise, so the idiom must be bent. The peak of the curve is where those payoffs balance. The same structure plausibly governs speaker and hearer, market maker and trader, generator and discriminator. This is a hypothesis for the whole pentad, and like the Air and Chopin it is described here, not audited.</p>
+
+  <h3>Figure: the five terms and the latent</h3>
+  <svg viewBox="0 0 320 320" role="img" aria-label="Five terms around the latent">
+    <path class="st" d="M160 40L230.5 257.1 45.9 122.9H274.1L89.5 257.1Z"/>
+    <circle class="dot" cx="160" cy="40" r="6"/><circle class="dot" cx="274.1" cy="122.9" r="6"/><circle class="dot" cx="230.5" cy="257.1" r="6"/><circle class="dot" cx="89.5" cy="257.1" r="6"/><circle class="dot" cx="45.9" cy="122.9" r="6"/>
+    <text x="160" y="26" text-anchor="middle">I Experience</text>
+    <text x="282" y="118">II Tokens</text>
+    <text x="238" y="278">III Variance</text>
+    <text x="82" y="278" text-anchor="middle">IV Game</text>
+    <text x="38" y="118" text-anchor="end">V Life</text>
+    <circle cx="160" cy="170" r="26" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/>
+    <text x="160" y="174" text-anchor="middle">latent</text>
+  </svg>
+  <p>The labels did not teach me the music; the music was already in my hands. They gave the music a vocabulary, and once it had one, what I already knew could be recalled, predicted and recombined.</p>
+
   <h2 id="links">Sources and the long road ahead</h2>
   <div class="links">
     <a href="https://www.teoria.com/en/articles/2017/BWV846/" target="_blank" rel="noopener"><b>BWV 846 article</b><small>teoria.com: the reading that convinced me</small></a>
     <a href="https://www.youtube.com/@joserodriguezalvira1151/videos" target="_blank" rel="noopener"><b>YouTube channel</b><small>Subscribed. The lifetime reading list.</small></a>
     <a href="https://www.youtube.com/watch?v=8USAs510ZrA" target="_blank" rel="noopener"><b>Featured video</b><small>Embedded above</small></a>
     <a href="https://www.americancomposers.org/composers/jose-rodriguez-alvira" target="_blank" rel="noopener"><b>Composer profile</b><small>American Composers Alliance</small></a>
+    <a href="https://www.youtube.com/@TheGospelUniversity" target="_blank" rel="noopener"><b>The Gospel University</b><small>Vaughn Braithwaite’s YouTube channel</small></a>
   </div>
 </main>
 <footer>Pentadic, rotating once per 120 seconds. Next up: the Air or Chopin?</footer>
