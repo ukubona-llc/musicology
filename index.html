@@ -716,20 +716,21 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
 
   <h3>Table: where the pentad came from</h3>
   <div class="scroll"><table>
-    <tr><th>Stage</th><th>Bottom-up: Jensen Huang</th><th>Top-down: neural analogue</th><th>Network</th><th>Result</th></tr>
+    <tr><th>Stage</th><th>Bottom-up: Jensen Huang</th><th>Top-down: neural analogue</th><th>Network<sup><a href="#fn1">1</a></sup></th><th>Result</th></tr>
     <tr><td><b>I</b></td><td>Not one of his four waves</td><td>Sensory-motor, thalamic</td><td>Open</td><td>People · World AI</td></tr>
-    <tr><td><b>II</b></td><td>Perception AI, his first wave</td><td>Basal ganglia</td><td>DMN</td><td>Information · Perception AI</td></tr>
+    <tr><td><b>II</b></td><td>Perception AI, his first wave</td><td>Cortical midline: medial prefrontal, posterior cingulate, precuneus</td><td>DMN</td><td>Information · Perception AI</td></tr>
     <tr><td><b>III</b></td><td>Agentic AI, his third wave</td><td>Hippocampus</td><td>Open</td><td>Services · Agentic AI</td></tr>
-    <tr><td><b>IV</b></td><td>Generative AI, his second wave</td><td>Prefrontal cortex</td><td>SN</td><td>Kapital · Generative AI</td></tr>
+    <tr><td><b>IV</b></td><td>Generative AI, his second wave</td><td>Basal ganglia, limbic structures, prefrontal cortex</td><td>SN</td><td>Kapital · Generative AI</td></tr>
     <tr><td><b>V</b></td><td>Physical AI, his fourth wave</td><td>Motor cortex</td><td>CEN</td><td>Goods · Embodied AI</td></tr>
     <tr><td><b>I′</b></td><td>—</td><td>The world changes and the thalamus receives the result</td><td>—</td><td>People′</td></tr>
   </table></div>
   <p style="font:14px system-ui,sans-serif;color:var(--mut)">His order is perception, generative, agentic, physical (<a href="https://rcrwireless.com/20250110/ai-ml/nvidia-charts-a-course-from-agentic-ai-to-physical-ai" target="_blank" rel="noopener">RCR Wireless</a>, <a href="https://ng.investing.com/news/transcripts/nvidia-at-gtc-2025-ai-and-accelerated-computing-innovations-93CH-1821146" target="_blank" rel="noopener">GTC 2025 transcript</a>). The pentad swaps the middle two and puts World AI in front. The stress page frames the hippocampus as conditioning IV; that is the anatomical case for Agentic before Generative.</p>
+  <p id="fn1" style="font:14px system-ui,sans-serif;color:var(--mut)"><b>1. Outstanding.</b> V is Motor cortex because of V → I′: its output changes the world, and the world is what the thalamus receives next. CEN is the frontoparietal control that drives it. II’s structure is proposed: the DMN’s cortical midline, since the basal ganglia and limbic structures now sit under SN. I and III have no network yet; I is presumably a sensorimotor one. III is open because the hippocampus is claimed twice, as limbic (so SN) and as the DMN’s medial temporal subsystem. The prefrontal cortex at IV overlaps the medial prefrontal at II, and lateral prefrontal belongs to CEN. The stress page assigns the networks differently (DMN to III, CEN to IV, DAN to V) and is not yet reconciled.</p>
 
   <div class="fig">
     <div>
       <h3>Figure: the five stages on a brain</h3>
-      <svg viewBox="0 0 460 290" role="img" aria-label="Schematic sagittal brain with the five stages placed on thalamus, basal ganglia, hippocampus, prefrontal cortex and motor cortex, and the world closing the loop">
+      <svg viewBox="0 0 460 290" role="img" aria-label="Schematic sagittal brain with the five stages placed on thalamus, cortical midline, hippocampus, basal ganglia with limbic structures, prefrontal cortex and motor cortex, and the world closing the loop">
         <defs><marker id="ah5" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--acc)"/></marker></defs>
         <ellipse cx="225" cy="128" rx="122" ry="88" fill="none" stroke="var(--mut)" stroke-width="1.5"/>
         <ellipse cx="170" cy="186" rx="32" ry="20" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
@@ -738,14 +739,17 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
         <ellipse cx="260" cy="116" rx="18" ry="24" fill="var(--acc)" fill-opacity=".14" stroke="var(--acc)" stroke-width="2"/>
         <ellipse cx="222" cy="124" rx="20" ry="14" fill="var(--acc)" fill-opacity=".14" stroke="var(--acc)" stroke-width="2"/>
         <path d="M205 143C193 165 214 181 247 171" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M286 80Q232 72 178 98" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round"/>
         <path d="M222 53Q258 45 288 61" fill="none" stroke="var(--acc)" stroke-width="8" stroke-linecap="round"/>
-        <text x="88" y="72" text-anchor="end">I · Thalamus</text>
-        <path d="M94 70L203 118" stroke="var(--mut)" stroke-width="1" fill="none"/>
+        <text x="88" y="40" text-anchor="end">II · Cortical</text><text x="88" y="55" text-anchor="end">midline · DMN</text>
+        <path d="M94 48L176 96" stroke="var(--mut)" stroke-width="1" fill="none"/>
+        <text x="88" y="108" text-anchor="end">I · Thalamus</text>
+        <path d="M94 106L203 122" stroke="var(--mut)" stroke-width="1" fill="none"/>
         <text x="352" y="44">V · Motor</text><text x="352" y="59">cortex · CEN</text>
         <path d="M348 50L292 62" stroke="var(--mut)" stroke-width="1" fill="none"/>
         <text x="352" y="104">IV · Prefrontal</text><text x="352" y="119">cortex · SN</text>
         <path d="M348 110L327 112" stroke="var(--mut)" stroke-width="1" fill="none"/>
-        <text x="262" y="276">II · Basal ganglia · DMN</text>
+        <text x="262" y="276">IV · Basal ganglia, limbic</text>
         <path d="M282 262L266 141" stroke="var(--mut)" stroke-width="1" fill="none"/>
         <text x="235" y="276" text-anchor="end">III · Hippocampus</text>
         <path d="M231 262L238 178" stroke="var(--mut)" stroke-width="1" fill="none"/>
@@ -754,7 +758,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
         <path d="M8 150L199 131" stroke="var(--acc)" stroke-width="2" fill="none" stroke-dasharray="4 3" marker-end="url(#ah5)"/>
         <text x="8" y="168" style="font-size:12px;fill:var(--mut)">the world answers: I′</text>
         <text x="170" y="222" text-anchor="middle" style="font-size:12px;fill:var(--mut)">cerebellum</text>
-        <text x="452" y="286" text-anchor="end" style="font-size:12px;fill:var(--mut)">front →</text>
+        <text x="452" y="200" text-anchor="end" style="font-size:12px;fill:var(--mut)">front →</text>
       </svg>
       <p style="font:14px system-ui,sans-serif;color:var(--mut)">Placement is symbolic, not anatomical. For a real sagittal section (Encyclopædia Britannica, so not reproduced here) see the <a href="https://ukubona-llc.github.io/stress/" target="_blank" rel="noopener">stress</a> page.</p>
     </div>
