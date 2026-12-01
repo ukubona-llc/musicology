@@ -106,6 +106,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#latitude"><span>🌗</span>Latitude</a>
       <a href="#beaumarchais"><span>🍾</span>Beaumarchais</a>
       <a href="#weak"><span>🔊</span>Weak</a>
+      <a href="#chopin"><span>🌙</span>Chopin</a>
       <a href="#abcde"><span>🏦</span>Capital</a>
       <a href="#links"><span>🔗</span>Links</a>
       <a href="#critique"><span>✍️</span>Critique</a>
@@ -1003,6 +1004,35 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
   <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/Qu9S-T1ew7U?start=11" title="WEAK - BASIC &amp; ADVANCE Piano-CHord Tutorial" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
   <p style="font:14px system-ui,sans-serif;color:var(--mut)">Video: &#8220;WEAK - BASIC &amp; ADVANCE Piano-CHord Tutorial&#8221;. If the player does not load, <a href="https://www.youtube.com/watch?v=Qu9S-T1ew7U&amp;t=11s" target="_blank" rel="noopener">open it on YouTube at 0:11</a>.</p>
   <div class="card"><b>Author&#8217;s note.</b> The pedagogy is structured and time-scale-aware (normal speed, then slowed down), the chords are labelled, and it labels far more augmented chords than the author has seen elsewhere. It also exposed a gap in his recent dom7&#9837;9 (rootless, with other extensions) breakthrough. Not yet audited against the video: which chords, at which times, and where the gap is.</div>
+
+  <h2 id="chopin">Chopin, Op. 28 No. 4: the engine in the opening bars</h2>
+  <p>A note added at 02:48 on 1 December 2026, straight after the Beaumarchais tab retired the claim that the Prelude &#8220;withholds tonic&#8221;. The author&#8217;s reading is the opposite and stronger: <b>the opening is a complete ii–V7–i in E minor, established from the first bars, with no tonic withheld.</b> The mechanism is the same one the Bach audit isolated: the bass keeps walking while the harmonic function changes underneath it.</p>
+
+  <h3>Table: one bass descent, five functions</h3>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Slot and label are the author&#8217;s. The &#8220;implied notes&#8221; column is Claude&#8217;s arithmetic from those labels in E minor, not read off the score.</p>
+  <div class="scroll"><table>
+    <tr><th>Bass</th><th>Function (author)</th><th>Implied notes, from the label</th><th>What changes</th></tr>
+    <tr><td><b>G</b></td><td>i, E minor in first inversion</td><td>G B E</td><td>Tonic, stated at once. Nothing is withheld.</td></tr>
+    <tr><td><b>F♯</b> (written G♭ in the author&#8217;s message; enharmonic)</td><td>ii</td><td>F♯ A C E</td><td>The ii slot of the engine, bass on its root.</td></tr>
+    <tr><td><b>F♯</b>, same bass note</td><td>V7, rootless, second inversion</td><td>F♯ A D♯ (+C if ♭9)</td><td>The bass does not move, the function does. F♯ is the root of ii and the fifth of B7. Only E→D♯ distinguishes the two chords.</td></tr>
+    <tr><td><b>F</b></td><td>Tritone substitution of V7</td><td>F A C E♭ (F7)</td><td>F7 shares the tritone of B7 (D♯/E♭ and A) and swaps its ends. The bass steps down a semitone while the dominant&#8217;s root moves by a tritone.</td></tr>
+    <tr><td><b>E</b></td><td>I7 resolving to i</td><td>E &#8230;</td><td>Arrival on the tonic root. The author&#8217;s label I7 is kept as written; see the first open item below.</td></tr>
+  </table></div>
+  <div class="box">G → F♯ → F → E · the bass never leaves its line · the functions do</div>
+
+  <h3>Why this belongs next to BWV 846</h3>
+  <div class="three">
+    <div><b>Same separation</b>Chord identity, harmonic function and bass motion come apart. In the Prelude in C the pedal fixed the bass and let the upper voices change identity. Here the bass moves by step and the function changes at one bass note (F♯), then again by tritone substitution at the next.</div>
+    <div><b>Node, not occupant</b>F♯ in the bass is an occupant. Whether it fills ii or the fifth of V7 is decided by the notes above it and by where it goes, which is the Nodes tab&#8217;s point in a single pitch.</div>
+    <div><b>Consistent with the melody claim</b>The Beaumarchais tab records the author&#8217;s statement that the melody has no E. If so, the harmony says E minor from bar 1 while the singing voice never names the home note. That image holds only if the melody claim does.</div>
+  </div>
+
+  <h3>What this does and does not show</h3>
+  <p>It shows, if the labels hold, that the ii–V7–i engine is present in the opening bars and that the &#8220;withholds tonic&#8221; reading was wrong from the first bar. It does <b>not</b> yet show that the engine was inherited from Bach. ii–V–i and the tritone substitution are common idioms across centuries, so presence of the engine is weak evidence of descent. The Preface hypothesis (the Air, BWV 1068, seeding this Prelude) is unchanged and still needs its own bar-by-bar comparison. Biamonte&#8217;s documented link is a different bass, the chromatic lament descent.</p>
+
+  <h3>Status and what would settle it</h3>
+  <p><b>Status:</b> the author&#8217;s reading, described, not audited. Claude has not checked it against the score and cannot verify note by note from memory; it got this Prelude wrong once already (see the Beaumarchais tab). <b>Open items:</b> (1) what &#8220;I7&#8221; denotes at the arrival, given that E minor is the key and a major I7 is not diatonic to it: a dominant-quality E7, an Em7, or a label for the chord&#8217;s function as the author reads it; (2) the spelling at the third step, F♯ or G♭ in the bass, E♭ or D♯ in the chord, which the score decides; (3) which bars each chord occupies and whether the ii and the rootless V7 share one bar or split it. <b>Tests:</b> open the score, write the bass and every pitch class for bars 1–4, and mark each chord against the table above.</p>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Written by Claude (Sonnet 5.5) from the session, 1 December 2026. The harmonic reading and the labels are the author&#8217;s; the implied-notes column and the caveats are Claude&#8217;s.</p>
 
   <h2 id="abcde">The capital stack: [ABCD]<sup>E</sup> and the event stream</h2>
   <p>A conversation with Gemini, kept in the order it happened. It starts from a watchlist screenshot dated 30 November 2026 and ends on the tensor indexation of the pentad. Every market figure in it is Gemini&#8217;s reading of the screenshot or its own recall, and none was checked here. Claude&#8217;s position is also not neutral: the thread&#8217;s central company is Anthropic, whose valuation, revenue and cloud deals it discusses, and Claude cannot verify any of that. Read the figures as Gemini&#8217;s, the framework as the author&#8217;s, and none of it as investment advice; Claude is not a financial advisor.</p>
