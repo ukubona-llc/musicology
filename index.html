@@ -110,6 +110,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#abcde"><span>🏦</span>Capital</a>
       <a href="#sapata"><span>⏱️</span>SAPATA</a>
       <a href="#triage"><span>🩹</span>Triage</a>
+      <a href="#twin"><span>🪞</span>Twin</a>
       <a href="#triumvirate"><span>🔺</span>Triumvirate</a>
       <a href="#links"><span>🔗</span>Links</a>
       <a href="#critique"><span>✍️</span>Critique</a>
@@ -1397,6 +1398,108 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <tr><td><b>5 &#183; Score</b></td><td>Hand function and safety first, then dollars; vary priors until the ranking flips</td></tr>
   </table></div>
   <p style="font:14px system-ui,sans-serif;color:var(--mut)"><b>Status:</b> design case; matrix cells are qualitative and untested; no priors or prices supplied. Rebuilt at t = 0 by Claude, 1 December 2026.</p>
+
+  <h2 id="twin">Twin: three axes — Pentad, Scale, Latency</h2>
+
+  <blockquote class="epi">
+    <p>Life is a series of prompts over time. No two lives can have the same sequence.</p>
+    <p style="font-size:.95rem;font-style:normal;color:var(--mut)">The five propositions, refined by the Δt / L split</p>
+  </blockquote>
+
+  <p>This tab archives the ontology on which everything else depends. The five propositions describe what happens. Scale <i>k</i> is the zoom at which it is observed. Latency supplies the clocks that govern when collisions become actionable and when outcomes are known. Computational efficiency is not allocative efficiency.</p>
+
+  <h3>I. The five propositions</h3>
+  <div class="scroll"><table>
+    <tr><th>Proposition</th><th>Description</th><th>Formal object</th><th>What it establishes</th></tr>
+    <tr><td><b>I</b></td><td>Life is a temporally ordered series of prompts. No two lives have identical trajectories.</td><td>P<sub>t,i</sub></td><td>Principal / Interiority</td></tr>
+    <tr><td><b>II</b></td><td>Any representation of a life is necessarily a tokenization of it.</td><td>R<sub>t,ij</sub></td><td>Discretization / Representation</td></tr>
+    <tr><td><b>III</b></td><td>Representations elicit responses through agents, while information is transmitted to future lives to preserve likeness.</td><td>A<sub>t,ijk</sub>, Γ<sub>t,ijk</sub></td><td>Agency / Generational transmission</td></tr>
+    <tr><td><b>IV</b></td><td>Prompts and responses necessarily generate collisions among lives and their representations in changing milieus.</td><td>Collisions(milieu<sub>t</sub>)</td><td>Interaction / Generalization</td></tr>
+    <tr><td><b>V</b></td><td>Collisions generate iterative, emergent allocation.</td><td>Allocation<sub>t</sub></td><td>Consequence / Selection</td></tr>
+  </table></div>
+  <p>The distinction in III is decisive:</p>
+  <div class="three">
+    <div><b>A</b>Agents that respond to representations</div>
+    <div><b>Γ</b>Information that survives the immediate interaction and can be transmitted to future lives</div>
+    <div><b>Endurance</b>Agency is local; Γ is what persists</div>
+  </div>
+
+  <h3>II. The scale dimension</h3>
+  <p>The five propositions describe what happens; <i>k</i> describes the scale at which we observe it. This is a zoom function, not another five-stage process. The same pentad operates at every scale.</p>
+  <div class="scroll"><table>
+    <tr><th>Scale</th><th>k</th><th>Unit of observation</th></tr>
+    <tr><td>Interiority</td><td>1</td><td>Occupant of a life</td></tr>
+    <tr><td>Relational</td><td>2</td><td>Node</td></tr>
+    <tr><td>Network</td><td>3</td><td>Network</td></tr>
+    <tr><td>Ecological</td><td>4</td><td>Milieu</td></tr>
+    <tr><td>Allocative</td><td>5</td><td>Weights</td></tr>
+  </table></div>
+  <div class="box">1 → 2 → 3 → 4 → 5 → 1′</div>
+  <p>1′ is not simply 1 again. It is the occupant after allocation. Continuity of identity without continuity of state:</p>
+  <div class="box">P<sub>t,i</sub>  ─collisions and allocation→  P<sub>t+1,i</sub>′</div>
+  <p>The life persists, but the life is not unchanged. The representation does not experience the allocation. The occupant does.</p>
+
+  <h3>III. Latency: the temporal coordinate</h3>
+  <p>Not all prompts, collisions or allocations operate on the same clock. Three distinct temporal quantities must be kept separate:</p>
+  <div class="three">
+    <div><b>Δt</b>The actionable window: how long before the consequence of inaction becomes irreversible (set by the pathology or event)</div>
+    <div><b>T</b>The outcome horizon: when consequences become observable</div>
+    <div><b>L</b>Loop latency: recognition + authorization + mobilization + execution (set by the system)</div>
+  </div>
+  <p>An allocation is feasible only if <b>L ≤ Δt</b>. A recognition model that shrinks one term of L does not by itself produce allocative efficiency. Allocative efficiency is the share of collisions for which the whole loop fits inside Δt. A catchment is the set of occupants for whom L ≤ Δt; anything that shrinks L or stretches Δt widens it.</p>
+
+  <div class="scroll"><table>
+    <tr><th>Care setting</th><th>Latency regime</th><th>Allocative imperative</th></tr>
+    <tr><td>First aid</td><td>Minutes</td><td>Immediate intervention</td></tr>
+    <tr><td>Emergency</td><td>Hours</td><td>Stabilization / triage</td></tr>
+    <tr><td>Inpatient / home telemetry</td><td>Daily</td><td>Continuous monitoring / adjustment</td></tr>
+    <tr><td>Urgent / expedited</td><td>Days–weeks</td><td>Timely intervention before irreversible deterioration</td></tr>
+    <tr><td>Outpatient</td><td>Months</td><td>Longitudinal management / prevention</td></tr>
+  </table></div>
+  <p>Latency is also scale-dependent. A hospital can act clinically in minutes while its institutional budget turns over annually. That mismatch is itself a source of collisions.</p>
+  <div class="scroll"><table>
+    <tr><th>Scale</th><th>Example</th><th>Relevant latency</th></tr>
+    <tr><td>k=1</td><td>Occupant</td><td>Physiological response</td></tr>
+    <tr><td>k=2</td><td>Node</td><td>Clinical encounter</td></tr>
+    <tr><td>k=3</td><td>Network</td><td>Referral and coordination</td></tr>
+    <tr><td>k=4</td><td>Milieu</td><td>Institutional response</td></tr>
+    <tr><td>k=5</td><td>Weights</td><td>Budgetary and policy cycles</td></tr>
+  </table></div>
+
+  <h3>IV. The revised architecture</h3>
+  <div class="box">P → R → (A, Γ) → Collisions → Allocation<sub>Δt, L, T</sub> → P′</div>
+  <div class="scroll"><table>
+    <tr><th>Dimension</th><th>Question</th><th>Primary failure mode when ignored</th></tr>
+    <tr><td><b>Ontology (Pentad)</b></td><td>What is the sequence of transformation and return?</td><td>Confusing the tokenization (R) with the embodied occupant (P′)</td></tr>
+    <tr><td><b>Scale k</b></td><td>At what zoom level are we observing?</td><td>Treating a zoom shift as a chronological stage, or ignoring k=5 weights</td></tr>
+    <tr><td><b>Temporal (Δt, L, T)</b></td><td>How fast must we act vs. how long the loop takes vs. when outcomes settle?</td><td>Optimizing fast recognition while leaving slow execution unaddressed</td></tr>
+  </table></div>
+  <p>Urgency is a function of risk, latency and reversibility. The cost of delay is not linear: five minutes in cardiac arrest is categorically different from five minutes in routine follow-up. Stabilization (a tourniquet, empiric antibiotics, a standing order) can stretch Δt; representation (perfusion imaging) can move the effective window. R and A therefore reach into a clock that is not purely exogenous.</p>
+
+  <h3>V. Sonnet 5.5 Max critique (archived verbatim)</h3>
+  <div class="card">
+    <p><b>The Δt / T split is the real gain, but the machine-generated draft uses “latency” for two different things. Separating them lets “computational ≠ allocative efficiency” be stated formally instead of just asserted.</b></p>
+    <p><b>Name the loop latency.</b> Δt is the window: how long before the consequence becomes irreversible, set by the pathology. L is the loop latency: recognition + authorization + mobilization + execution, set by the system. T stays the outcome horizon. An allocation is feasible only if L ≤ Δt. A recognition model shrinks one term of L, while allocative efficiency is the share of collisions where the whole loop fits inside Δt. A catchment area is then the set of occupants for whom L ≤ Δt, so anything that shrinks L or stretches Δt widens it.</p>
+    <p><b>The window isn’t exogenous.</b> Stabilization buys time (a tourniquet turns minutes into an hour or more). Your care ladder therefore reads as a relay in which each rung’s allocation extends Δt for the next. Representation moves it too: perfusion imaging let selected stroke patients be treated well past the old fixed window. R and A reach into a clock the draft treats as given.</p>
+    <p><b>Latency moves Γ upstream; it doesn’t starve it.</b> The draft says that in fast regimes much of what happens compresses into survival or graveyard before anything can be encoded. But resuscitation algorithms, trauma protocols and standing orders are among the densest Γ in medicine: decisions pre-compiled so L fits inside a short Δt. A short window dictates when Γ must be written, before the collision rather than after.</p>
+    <p><b>Two fixes.</b> First, k is already the agent index in A<sub>tijk</sub> and Γ<sub>tijk</sub>, and is now also the scale coordinate, so rename one. Second, “urgent care (weeks)” doesn’t match usual practice, where urgent care runs on a same-day clock and weeks describes expedited referral. The ladder only works if the bands don’t overlap.</p>
+    <p><b>Testing on living donation.</b> I’d run the donor rather than the recipient, because two clocks collide inside one decision. The recipient’s window is running: time on dialysis accrues, and more of it before transplant is associated with worse outcomes. The donor has no window of their own, so their decision sits on someone else’s clock, and nephrectomy can’t be undone. Irreversibility cuts opposite ways: for the recipient, waiting destroys option value; for the donor, acting does. Read this way, consent, independent donor advocacy and the right to withdraw are Γ built to decouple the two clocks.</p>
+    <p>The second mismatch is T against what is observed. In your design the simulation covers donor years 15–30, the slice of T that would otherwise sit in Unknown<sub>t</sub>. That sharpens the consent question in the model’s own terms: at decision time the donor consents to a representation of the decades ahead, while the occupant, not the representation, receives the allocation. Proposition I adds a twist. Since no two lives share a sequence, even the observed comparator, a screened nondonor, stands in for a counterfactual life that is never lived.</p>
+    <p>Next step would be to put numbers on Δt, L and T for each rung of the donor pathway and see where L > Δt. Or I can run the same test on a short-window case like postpartum hemorrhage, where L ≤ Δt is the whole game.</p>
+  </div>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Routed to the more expensive model because the design of everything downstream rests on this separation. The critique is preserved verbatim.</p>
+
+  <h3>Three sharp tensions</h3>
+  <div class="three">
+    <div><b>1 · Clock mismatch as collision</b>When k=1 or k=2 runs on minutes/hours and k=5 runs on quarters/years, the gap itself generates stockouts, bottlenecks and uncompensated care that loop into P′.</div>
+    <div><b>2 · Latency shapes Γ</b>Fast regimes force pre-compiled Γ (protocols, standing orders) so that L fits inside Δt. Slow regimes allow post-hoc refinement of institutional memory.</div>
+    <div><b>3 · Irreversibility and Unknown<sub>t</sub></b>Urgency spikes when Δt is short <i>and</i> Unknown<sub>t</sub> is high while waiting collapses future options (empiric sepsis treatment versus waiting for cultures).</div>
+  </div>
+
+  <h3>Ukubona</h3>
+  <p>Ukubona, in this formulation, is the study of how lives become legible to one another, collide, and allocate the conditions of one another’s continuation. The representation does not experience the allocation. The occupant does. Because allocation changes the conditions of subsequent prompts, the system is recursive.</p>
+  <div class="box">Life = Prompts → Tokenization → Agency/Transmission → Collisions → Allocation → Life′</div>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)"><b>Status:</b> ontology locked for downstream use (triage, SAPATA, digital twin). Index repair still open: k as both agent index and scale coordinate. Care-ladder bands adjusted to avoid overlap. Living-donation pathway and postpartum-hemorrhage short-window cases remain the preferred stress tests.</p>
 
   <h2 id="triumvirate">Triumvirate: Beaumarchais, Mozart, Renoir, with Benacerraf in the zone</h2>
 
