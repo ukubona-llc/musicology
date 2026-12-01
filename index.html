@@ -109,6 +109,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#chopin"><span>🌙</span>Chopin</a>
       <a href="#abcde"><span>🏦</span>Capital</a>
       <a href="#sapata"><span>⏱️</span>SAPATA</a>
+      <a href="#triage"><span>🩹</span>Triage</a>
       <a href="#links"><span>🔗</span>Links</a>
       <a href="#critique"><span>✍️</span>Critique</a>
     </nav>
@@ -1254,6 +1255,130 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
   <h3>Status and what would settle it</h3>
   <p><b>Status:</b> described, not audited. The framework is the author&#8217;s; the Chappelle lines are from published reports of Ballasy&#8217;s video; Kelly&#8217;s monologue is as supplied and unchecked. <b>Left open:</b> the thread&#8217;s own question of whether the router in a deployment is the tokenizer (frozen) or the gate (learned), which the thesis has to name. <b>Tests:</b> (1) transcribe Ballasy&#8217;s post from the audio and replace the table above; (2) fill one real care pathway with a cadence and a time constant per tier and look for aliasing in the data; (3) show the one-sided tardiness cost on one real triage record.</p>
   <p style="font:14px system-ui,sans-serif;color:var(--mut)">Compressed by Claude (Sonnet 5.5), 1 December 2026, from a thread the author supplied, with the quotations checked against published reports the same day.</p>
+
+  <h2 id="triage">Triage: a broken hand, a $3,000 bill, and the clock</h2>
+
+  <blockquote class="epi">
+    <p>I wasted time, and now doth time waste me.</p>
+    <p>How sour sweet music is, when time is broke and no proportion kept! So is it in the music of men&#8217;s lives.</p>
+    <p style="font-size:.95rem;font-style:normal;color:var(--mut)">Richard II, Act 5, Scene 5, in the dungeon. The author&#8217;s gloss, as it popped out of his head: the same line he reached for while writing the case below.</p>
+  </blockquote>
+
+  <p>This follows the SAPATA tab, which put the clock first. Here the clock meets a family and a bill. The case is a real one from 2025, given by the author below in his own words, kept verbatim with its typos. <b>The simulation starts at t = 0, right after the injury.</b> No care has been sought and no X-ray exists. The twin knows only that an 8-year-old&#8217;s hand was caught in a fence and hurts. What happened afterwards, a hairline metacarpal fracture found in an ER and a $3,000 bill including an X-ray, is the hidden state and the cost of one policy. The simulation reveals it; neither the family nor the twin has it at t = 0. The design question: what would the family ask at t = 0, and does the low-cost policy of waiting until they are back in Uganda to see an orthopaedist survive a test in which everything upstream (stages I to IV) is judged against one objective, V. Allocation? One more unknown: July 2 is the week new residents start, which Claude reads as the author&#8217;s &#8220;fresh-faced intern&#8221; hint, so any ER read carries that uncertainty too. Status: a design case, not medical advice. Claude is not a clinician.</p>
+
+  <h3>The case, as the author gave it</h3>
+  <div class="card">
+    <p style="margin-top:0">8yo Ugandan boy on summer vacation in Texas with his family when he jumps over a picket fense, his hand is caught, and later in ER found to have a hairline fracture metacarpal. now lets imagine we have the ideal client-facing digital twin app to route this from the boys incident. They&#8217;ve no travel insurance, cost them 3000 USD at the ER (including an X-ray). it was July 2nd, so you get the drift (fresh-faced intern). what is the boys interiority? isn&#8217;t it really a dynamical pain score? 0-2 under conditions of immobility and tender and upto 6-7/10 in others.. can&#8217;t this family wait a 2 weeks to return to uganda see an orthpedic????</p>
+    <p style="margin-bottom:0"><b>Then, after Claude first answered as if the case were live:</b> I don&#8217;t think you get me. I gave you the facts. this happened in 2025. Now I want to build a simulation where the family has the client-facing digital twin i&#8217;m building. what would they ask it? and i want to stress test it by considering a low-cost solutoin (wait till uganda). feel me? that is pure V. Allocation... everything upstream is being tested against one objective</p>
+    <p style="margin-bottom:0"><b>Then, after Claude put the X-ray question at stage I:</b> this is a silly question because we don&#8217;t know about this x-ray finding, feel me?</p>
+    <p style="margin-bottom:0"><b>Then, after Claude still treated the ER as done:</b> you&#8217;ve completely misunderstood EVERYTHING. I&#8217;m simulating a scenario right after injury. And we haven&#8217;t yet sought any fuckin&#8217; care. is that so hard to understand. t=0</p>
+  </div>
+
+  <h3>The super important points</h3>
+  <div class="three">
+    <div><b>1 &#183; Interiority is more than a pain score</b>Pain is a real dynamical variable here: low at rest, 6&#8211;7 out of 10 under load, a function of load, immobilisation, time and analgesia. It is a poor deadline signal. At t = 0 nobody has seen the bone, and an unseen fracture can be quiet while misaligned. A child who feels fine is the one who tests the hand.</div>
+    <div><b>2 &#183; &#8220;Wait&#8221; is a policy, judged at V</b>The question is not wait versus see a doctor. Every stage upstream is tested against one ledger: Budget, Payoff, Survival, Graveyard, Unknown.</div>
+    <div><b>3 &#183; Buy information, not care</b>At t = 0 the state of the bone is an uncertain band, not a point. The cheapest moves that shrink it, such as a nurse line, a telehealth look or a pharmacy splint with a reassessment the next day, come before the $3,000 decision, and the escalation triggers stay armed throughout.</div>
+    <div><b>4 &#183; The horizons are asymmetric</b>The savings land in week 1. The possible loss, a malunion or weaker grip, lands in months or years. Weights are the exchange rate between horizons, and the slowest rung should set the terms for the fast one.</div>
+    <div><b>5 &#183; Money runs through every stage</b>For this family Budget is the binding constraint, so the bill itself is a prompt. Itemised bills, self-pay discounts and financial-assistance programmes are routine questions to ask a hospital.</div>
+    <div><b>6 &#183; Two nodes, not one</b>The first is at t = 0, before any imaging: which tier, how fast, at what cost. The second comes only once a read exists: can the family wait for Uganda? Waiting wins at the second node only if a short list of gates holds.</div>
+  </div>
+
+  <h3>The boy&#8217;s interiority, as a state vector</h3>
+  <div class="scroll"><table>
+    <tr><th>Coordinate</th><th>What it carries</th><th>Why it is not the pain score</th></tr>
+    <tr><td><b>Pain</b></td><td>About 0&#8211;2 at rest and tender; 6&#8211;7 out of 10 under load</td><td>Moves with load, splinting and analgesia; says little about alignment.</td></tr>
+    <tr><td><b>Function</b></td><td>Whether the fingers overlap when he makes a fist; grip</td><td>Malrotation can sit under a calm pain score.</td></tr>
+    <tr><td><b>Circulation</b></td><td>Finger colour, warmth, feeling, swelling</td><td>The fast-clock channel: minutes to hours.</td></tr>
+    <tr><td><b>Sleep and mood</b></td><td>Night pain, fear of the hand</td><td>Early drift in the trajectory.</td></tr>
+    <tr><td><b>Adherence</b></td><td>Willingness to play, splint kept on and dry</td><td>The commonest real hazard for an 8-year-old.</td></tr>
+    <tr><td><b>Proxy weight</b></td><td>The parent reports; the twin discounts accordingly</td><td>The principal is a child, so P<sub>ti</sub> arrives through a representative.</td></tr>
+  </table></div>
+
+  <h3>First node, t = 0: what the twin has and the first routing</h3>
+  <p>The twin has a mechanism (hand caught in a fence), a child of 8, pain of about 0&#8211;2 at rest and up to 6&#8211;7 out of 10 on use, no insurance, a Texas address, a flight home in about two weeks, and the date, July 2. It has no imaging and no examination. Pain, swelling and willingness to move the fingers cannot separate a bruise from a crack; only an examination and imaging can. So the first routing is by clock, not by diagnosis:</p>
+  <div class="scroll"><table>
+    <tr><th>Branch</th><th>What puts him here</th><th>Tier and clock</th><th>Cost posture</th></tr>
+    <tr><td><b>1 &#183; Emergency</b></td><td>Any of the &#8220;go now&#8221; signs below, or an obvious deformity or open wound</td><td>ER, minutes to hours</td><td>Accepted; this branch is not priced against waiting.</td></tr>
+    <tr><td><b>2 &#183; Needs a look</b></td><td>No emergency sign, but a tender spot on the bone, swelling, bruising or pain on use that persists</td><td>An examination and probably an X-ray within a day or two. A nurse line or telehealth call first to decide; then urgent care or a community clinic. Around the Fourth of July the options narrow and the ER becomes the default.</td><td>This is where the money decision lives.</td></tr>
+    <tr><td><b>3 &#183; Home care</b></td><td>Settling quickly, uses the hand normally, no tender spot</td><td>First aid and reassessment, hours to days</td><td>About 0</td></tr>
+  </table></div>
+  <p><b>&#8220;Wait till Uganda&#8221; at t = 0 is branch 2 treated as branch 3 for about 14 days, with no look at all.</b> That is the policy under test. A pain score of 6&#8211;7 on use is, on its own, a reason the twin should not file him under branch 3.</p>
+
+  <h3>The hidden state, revealed by the simulation</h3>
+  <div class="scroll"><table>
+    <tr><th>Hidden state</th><th>If the family waits for Uganda (no US look)</th><th>If the family goes to the ER now</th></tr>
+    <tr><td><b>Bruise or sprain, no fracture</b></td><td>Settles; about $0.</td><td>About $3,000 spent on reassurance.</td></tr>
+    <tr><td><b>Stable hairline fracture</b> &#8212; the state in the author&#8217;s real case</td><td>Probably heals if the hand is protected; the diagnosis comes at day ~14 in Kampala; the ER bill is saved. Risk: a child who keeps using the hand.</td><td>Splint, discharge, referral; $3,000 including the X-ray, as it happened.</td></tr>
+    <tr><td><b>Displaced or rotated fracture</b></td><td>The early window to correct it shrinks; the orthopaedist sees it late.</td><td>Caught and referred early; the cost may exceed $3,000.</td></tr>
+    <tr><td><b>Circulation compromise, open wound or growth-plate injury</b></td><td>Potentially serious harm unless the escalation triggers fire in time.</td><td>Urgent treatment.</td></tr>
+  </table></div>
+  <p>Only the second row happened. In that row waiting would have saved $3,000. The twin could not know that at t = 0, so the policy is scored across all four rows, not in the realised one. No probabilities are supplied here; the author sets them.</p>
+
+  <h3>Second node: once a read exists, can they wait two weeks? Conditionally</h3>
+  <p>This applies only after imaging and a read exist, which at t = 0 they do not. The guidance is not uniform. MedlinePlus says a <a href="https://medlineplus.gov/ency/patientinstructions/000552.htm" target="_blank" rel="noopener">follow-up exam is typical 1 to 3 weeks after the injury</a>. AMBOSS says <a href="https://www.amboss.com/us/knowledge/Metacarpal_fractures" target="_blank" rel="noopener">all metacarpal fractures need evaluation by hand surgery or orthopedics</a>, and its follow-up timing is within 1 week for the 2nd to 5th metacarpals and urgent for the thumb. Two weeks therefore sits inside an uncertain band. The wait is defensible only if all of these hold:</p>
+  <div class="scroll"><table>
+    <tr><th>Gate</th><th>If it fails</th></tr>
+    <tr><td>The ER read says nondisplaced and not angulated, and finger rotation is normal on exam.</td><td>Recheck sooner, in the US or by early flight.</td></tr>
+    <tr><td>You know which metacarpal it is.</td><td>The thumb has a shorter follow-up window.</td></tr>
+    <tr><td>The skin was not broken.</td><td>Infection and tetanus questions move to the front.</td></tr>
+    <tr><td>The images are in hand on disc or a download link, and a Kampala orthopaedic slot is booked.</td><td>No remote review is possible; the wait loses its hedge.</td></tr>
+    <tr><td>The escalation triggers below are wired in and pain is trending down, not up.</td><td>Reroute to C or D in the table further down.</td></tr>
+  </table></div>
+
+  <h3>First aid, over-the-counter relief and the warning signs</h3>
+  <p style="font:14px/1.5 system-ui,sans-serif;color:var(--mut)">If the ER gave a specific plan or prescription, that overrides everything here. Doses below are what the manufacturer&#8217;s label reports and depend on weight, which this case does not give.</p>
+  <div class="three">
+    <div><b>First aid</b>At t = 0, before any splint: support the hand in the position that hurts least, with a rolled towel, a pharmacy splint or a sling; do not pull on or straighten the fingers, and take off any rings early. Once a clinician has placed a splint, keep it on, dry and unmodified; children&#8217;s hospital guidance is <a href="https://khpi.kidshealth.org/en/parent/1634.html" target="_blank" rel="noopener">not to remove or change its position</a> unless the specialist says so, and to cover it with sealed bags for washing. Keep the hand raised above heart level for the first days. A cold pack in a cloth over the splint, in short sessions, is reasonable, never directly on skin and never wetting the splint. Nothing goes inside the splint. No gripping, climbing, ball games or bikes until cleared.</div>
+    <div><b>Over-the-counter</b>Acetaminophen (Children&#8217;s Tylenol, 160 mg per 5 mL): the label says to use weight if possible, otherwise age. Its chart lists 48&#8211;59 lb (6&#8211;8 years) as 10 mL and 60&#8211;71 lb (9&#8211;10 years) as 12.5 mL, every 4 hours while symptoms last, no more than 5 times in 24 hours, and not beyond 5 days unless a doctor directs. Use only the cup supplied. Ibuprofen: use the weight chart on its own label or ask a pharmacist; no number is given here because the current label was not confirmed. Avoid aspirin in children, and do not double up on acetaminophen across products.</div>
+    <div><b>Three clocks of warning</b><i>Go to an ER or urgent care now:</i> fingers pale, blue, cold, numb or tingling; he cannot move his fingers; severe or rapidly worsening pain, or pain when the fingers are gently stretched; swelling spreading up the hand or forearm; the splint feels too tight.<br><i>Same day, call or be seen:</i> pain that medicine does not help; fever; blisters, rashes or raw spots around the splint, or a bad smell; a wet or loose splint; if the skin was broken, redness, warmth, pus or red streaks.<br><i>Within days, to bring the orthopaedist forward:</i> a finger that crosses its neighbour on a fist or sits crooked; pain worse after day 3&#8211;4 instead of settling; a hard knock or a fall on the hand; the splint failing because he keeps using the hand.</div>
+  </div>
+  <p>Calm pain at rest never replaces the alignment check, which is why the follow-up still matters.</p>
+
+  <h3>What the family would ask the twin</h3>
+  <div class="scroll"><table>
+    <tr><th>Stage</th><th>What the family actually asks</th></tr>
+    <tr><td><b>I &#183; Prompt</b></td><td>Right after the fall, nothing seen and nothing imaged. What happened to his hand? Is it broken or only bruised, and how would we know? Is this an emergency? Is he safe tonight, and what do we watch for? What do we do for the pain right now?</td></tr>
+    <tr><td><b>II &#183; Routing</b></td><td>Does he need the ER, urgent care or a nurse line, or can this be handled at the house? How fast? What would make it an emergency? What is the cheapest place that can examine him and take an X-ray, and is it open on July 2?</td></tr>
+    <tr><td><b>III &#183; Scaling</b></td><td>Can a nurse or doctor look at photos or a video of the hand tonight? Can someone in Kampala advise from here? Can we buy a splint and sling at a pharmacy? Who checks the fingers, and how often through the night?</td></tr>
+    <tr><td><b>IV &#183; Collisions</b></td><td>No insurance against an unknown bill. The holiday week, when clinics shorten or close and the ER is the default. The flight date and change fees. New residents on the ER floor in July. Relatives with opinions. An 8-year-old who wants to keep playing.</td></tr>
+    <tr><td><b>V &#183; Allocation</b></td><td>What is the cheapest path that is still safe? Can we just wait until Uganda and see an orthopaedist there? What does waiting cost if it is wrong? If we do go, can the bill be priced first, then itemised, discounted or put on a payment plan?</td></tr>
+  </table></div>
+
+  <h3>Stress-testing &#8220;wait&#8221; at V. Allocation</h3>
+  <div class="scroll"><table>
+    <tr><th>Policy</th><th>Budget now</th><th>Payoff</th><th>Survival</th><th>Graveyard</th><th>Unknown</th></tr>
+    <tr><td><b>A &#183; Wait for Uganda, home first aid only, no US look</b></td><td>About 0</td><td>Savings land immediately; in the real case, the $3,000</td><td>Hand function over years</td><td>The early window to catch a shift or rotation, and any chance to know the state</td><td>Everything about the bone; whether the triggers fire in time</td></tr>
+    <tr><td><b>B &#183; Cheap information first: nurse line or telehealth, pharmacy splint, reassess the next day, triggers armed</b></td><td>Small</td><td>Same savings if the state is benign, with an early exit to C or D if not</td><td>High, with a check in the first day</td><td>Little</td><td>How good a remote look can be; holiday-week availability</td></tr>
+    <tr><td><b>C &#183; Urgent care or clinic X-ray within a day or two</b></td><td>Moderate; price it by phone first</td><td>A read and a splint at a lower cost than the ER, if one is open</td><td>High</td><td>Part of the savings</td><td>Holiday hours; the clinic&#8217;s referral path</td></tr>
+    <tr><td><b>D &#183; ER now (what happened)</b></td><td>About $3,000 including the X-ray</td><td>Certainty, a splint and a referral</td><td>Highest</td><td>The savings</td><td>The quality of the read in a July ER; the final bill</td></tr>
+  </table></div>
+
+  <div class="fig" style="margin:22px 0">
+    <svg viewBox="0 0 640 250" role="img" aria-label="Two spindle shapes over a 28-day axis. The upper one, policy A, waiting for Uganda with no look, stays wide the whole way. The lower one, policy B, pinches within the first day or two at one cheap look and stays narrow. A dashed line marks the flight on day 14." style="width:100%;height:auto">
+      <path d="M40 70 C 150 20, 480 20, 560 70 C 480 120, 150 120, 40 70 Z" fill="var(--acc)" fill-opacity=".2" stroke="var(--acc)" stroke-width="2"/>
+      <path d="M40 175 C 48 150,58 150,70 168 L 480 168 C 520 168,540 173,560 175 C 540 177,520 182,480 182 L 70 182 C 58 200,48 200,40 175 Z" fill="var(--acc)" fill-opacity=".2" stroke="var(--acc)" stroke-width="2"/>
+      <circle cx="70" cy="175" r="5" class="dot"/>
+      <line x1="320" y1="34" x2="320" y2="218" stroke="var(--acc2)" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <line x1="40" y1="224" x2="600" y2="224" stroke="var(--line)" stroke-width="1.5"/>
+      <path d="M40 220V228M180 220V228M320 220V228M460 220V228M600 220V228" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+      <text x="40" y="244" text-anchor="middle">day 0 · injury</text><text x="180" y="244" text-anchor="middle">7</text><text x="320" y="244" text-anchor="middle">14</text><text x="460" y="244" text-anchor="middle">21</text><text x="600" y="244" text-anchor="middle">28</text>
+      <text x="44" y="22">A · wait for Uganda, no look: the band stays wide</text>
+      <text x="44" y="130">B · one cheap look in the first day or two: pinch</text>
+      <text x="326" y="48">flight, day 14</text>
+    </svg>
+    <div>
+      <h3 style="margin-top:0">Reading the figure</h3>
+      <p>Each spindle is how wide the estimate of the recheck deadline is, by day. A is the plain wait: the band stays wide through the whole window, and the flight lands inside the uncertainty. B takes one cheap sample in week 1, at the dot, and the band pinches to a narrow neck for the rest of the stay. The geometry carries the argument: the bulge is the information the family lacks, and the pinch is what a small remote review buys.</p>
+    </div>
+  </div>
+
+  <h3>Simulation structure</h3>
+  <p>1. Sample the hidden state of the fracture, which the family cannot see: stable, subtle malrotation, or more extensive than read. The author sets the priors; no epidemiology is supplied here. 2. Run each policy through II to IV with its own cadence and failure modes: a late reply, a bad image upload, a missed trigger, a child who plays anyway. 3. Score everything at V on one objective, expected hand function minus dollars, with weights on horizon. The test is how far the prior can move before A stops winning. Where A flips to B or C is the number the twin needs.</p>
+
+  <h3>Status and what would settle it</h3>
+  <p><b>Status:</b> a design case, described and not audited. The follow-up windows are as the cited sources state them and the guidance differs between them. <b>Left open:</b> the child&#8217;s weight, which metacarpal, and the ER&#8217;s written read, all of which move the gates. <b>Tests:</b> (1) set the priors and run the three-step simulation; (2) price the Kampala review, a US recheck and a flight change on the real figures; (3) check the label doses against the current official labels before any of this reaches a family.</p>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Compressed by Claude (Sonnet 5.5), 1 December 2026, from the thread the author supplied. The case and its questions are the author&#8217;s; the clinical guidance is from the sources linked above.</p>
 
   <h2 id="links">Sources and the long road ahead</h2>
   <div class="links">
