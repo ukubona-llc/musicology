@@ -116,6 +116,7 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
       <a href="#links"><span>🔗</span>Links</a>
       <a href="#critique"><span>✍️</span>Critique</a>
       <a href="#orchestrator"><span>🎛️</span>Orchestrator</a>
+      <a href="#schema"><span>🧬</span>Schema</a>
     </nav>
   </div>
 </header>
@@ -2157,6 +2158,124 @@ footer{color:var(--mut);font:14px system-ui,sans-serif;text-align:center;padding
     <li><b>One <code>agent</code> and one <code>representation</code>.</b> The page’s habit is several voices kept side by side. The fields should be lists of {agent, representation} pairs, or “preserve disagreements” is lost at the first step.</li>
   </ul>
   <p><b>The closing question is a spec, not a verdict.</b> Its five verbs are route itself, recruit agents, preserve disagreements, test representations, and allocate attention. Of the five, only “preserve disagreements” is demonstrated on the page today. The other four are the open work. Whether a self-routing stream beats the author routing by hand is an open empirical question, and the page can put a date on it.</p>
+  <h2 id="schema">Schema: the event record, as drafted</h2>
+  <p>Added 2 December 2026, following the <a href="#orchestrator">Orchestrator</a> tab. Kept as is: the JSON Schema first, then four sample events, one per line. The records are append-only, so a correction is a new line that supersedes the old one. Predecessor ids in the first two events (<code>bwv846-bar12-original-audit</code>, <code>bwv846-critique-bars20-21-v-i-in-f</code>) and the evidence <code>checked</code> flags were supplied by Claude and are unverified. The Chopin falsifier is also Claude’s wording.</p>
+
+  <h3>event.schema.json</h3>
+<pre style="overflow-x:auto;font-size:.8rem"><code>{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ukubona-llc.github.io/schema/event.schema.json",
+  "title": "Ukubona intellectual event (one NDJSON line)",
+  "description": "P -&gt; R -&gt; A -&gt; Gamma -&gt; Collisions -&gt; Allocation -&gt; P'. Records are append-only: a correction is a new event that supersedes an old one, never an edit.",
+  "type": "object",
+  "required": ["event_id", "date", "prompt", "router", "voices", "status", "next_prompt"],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "date": { "type": "string", "format": "date" },
+    "page_anchor": { "type": "string", "pattern": "^#[a-z0-9-]+$", "description": "Section of index.html that renders this event." },
+
+    "prompt": { "type": "string", "description": "P: the encounter or question." },
+    "router": { "type": "string", "description": "R: who or what chose the agents, and why (author by hand, a model, a rule)." },
+
+    "voices": {
+      "type": "array", "minItems": 1,
+      "description": "A, Gamma: every agent consulted, each with its own representation. Disagreement lives here as two or more entries, not as a merged summary.",
+      "items": {
+        "type": "object",
+        "required": ["agent", "kind", "representation"],
+        "additionalProperties": false,
+        "properties": {
+          "agent": { "type": "string" },
+          "kind": { "enum": ["author", "model", "score", "primary_source", "instrument", "other"] },
+          "representation": { "type": "string" },
+          "verbatim": { "type": "boolean", "default": false, "description": "True when representation is kept word for word." }
+        }
+      }
+    },
+
+    "evidence": {
+      "type": "array", "default": [],
+      "items": {
+        "type": "object",
+        "required": ["kind", "ref"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": { "enum": ["score", "video", "article", "dataset", "run", "page_section", "other"] },
+          "ref": { "type": "string" },
+          "checked": { "type": "boolean", "default": false, "description": "Has anyone actually opened or run it?" }
+        }
+      }
+    },
+
+    "status": {
+      "enum": ["verified_core", "described_not_audited", "touched", "missing", "hypothesis", "wrong", "open"],
+      "description": "Fixed vocabulary; matches the page's labels plus hypothesis, wrong and open."
+    },
+
+    "tests": {
+      "type": "array", "default": [],
+      "description": "What would settle it. Required for hypothesis, described_not_audited and open.",
+      "items": {
+        "type": "object",
+        "required": ["falsifier", "state"],
+        "additionalProperties": false,
+        "properties": {
+          "falsifier": { "type": "string", "description": "The observation that would make the claim fail." },
+          "state": { "enum": ["not_run", "running", "passed", "failed"] },
+          "due": { "type": "string", "format": "date" }
+        }
+      }
+    },
+
+    "supersedes": { "type": "array", "items": { "type": "string" }, "default": [], "description": "event_ids this event corrects or replaces. The old events stay in the stream." },
+    "superseded_by": { "type": "array", "items": { "type": "string" }, "default": [], "description": "Filled in by a later append-only index, not by editing this record." },
+
+    "collisions": {
+      "type": "array", "default": [],
+      "items": {
+        "type": "object",
+        "required": ["with", "outcome"],
+        "additionalProperties": false,
+        "properties": {
+          "with": { "type": "string", "description": "An event_id, evidence ref or constraint." },
+          "outcome": { "enum": ["survived", "corrected", "narrowed", "refuted", "unresolved"] },
+          "note": { "type": "string" }
+        }
+      }
+    },
+
+    "allocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "decision": { "enum": ["pursue", "audit", "defer", "drop", "none"] },
+        "resource": { "type": "string", "description": "Attention, a model run, a score check, a deployment." },
+        "by": { "type": "string", "description": "Who decided: author, router, rule." }
+      }
+    },
+
+    "next_prompt": { "type": "string", "description": "P-prime." }
+  },
+
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["hypothesis", "described_not_audited", "open"] } }, "required": ["status"] },
+      "then": { "required": ["tests"], "properties": { "tests": { "minItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "wrong" } }, "required": ["status"] },
+      "then": { "properties": { "superseded_by": { "type": "array" } } }
+    }
+  ]
+}</code></pre>
+
+  <h3>events.ndjson</h3>
+<pre style="overflow-x:auto;font-size:.8rem"><code>{"event_id":"bwv846-bar12-reading","date":"2026-11-30","page_anchor":"#critique","prompt":"Bar 12 of BWV 846 was read as I7(b9), C7(b9). Is that right?","router":"author, by hand, to Claude (critique pass)","voices":[{"agent":"Claude","kind":"model","representation":"Bach spells C-sharp and takes it up to D; bar 14, its transposition, is read as V. Bar 12 is VI7(b9) in C: A7(b9)/G, no root, the V of ii.","verbatim":false},{"agent":"author","kind":"author","representation":"Agrees; the four-bar groups leave one bar as a pivot, sometimes a cadence (A7b9).","verbatim":false}],"evidence":[{"kind":"score","ref":"BWV 846, bars 12-14","checked":true},{"kind":"run","ref":"music21 encoding (lacks bar 26)","checked":true}],"status":"verified_core","tests":[],"supersedes":["bwv846-bar12-original-audit"],"collisions":[{"with":"bwv846-bar12-original-audit","outcome":"corrected","note":"Spelling and resolution decide the node, since a dim7 can be a rootless b9 over four roots."}],"allocation":{"decision":"none","by":"author"},"next_prompt":"Apply the same spelling-and-resolution test to every rootless diminished bar."}
+{"event_id":"bwv846-bars20-21-stay-in-c","date":"2026-11-30","page_anchor":"#critique","prompt":"Do bars 20-21 pivot to F?","router":"author, by hand, to Claude","voices":[{"agent":"author","kind":"author","representation":"The piece is only in C and G, with no pivot to F. Bar 21 is IV, and A7(b9) is VI7 in C.","verbatim":false},{"agent":"Claude","kind":"model","representation":"Agrees; this replaces V-I in F. Bar 22 is F#dim7, read as II7(b9) without its root, then V in bar 23.","verbatim":false}],"evidence":[{"kind":"score","ref":"BWV 846, bars 20-23","checked":true}],"status":"verified_core","tests":[],"supersedes":["bwv846-critique-bars20-21-v-i-in-f"],"collisions":[{"with":"bwv846-critique-bars20-21-v-i-in-f","outcome":"corrected"}],"allocation":{"decision":"none","by":"author"},"next_prompt":"Does Bar 21 serving in the ii slot (Dm9 without its root) hold across the other transpositions?"}
+{"event_id":"chopin-op28-4-engine","date":"2026-11-30","page_anchor":"#chopin","prompt":"Does the B7b9 turnaround in Chopin Op. 28 No. 4 run the same engine as Bach BWV 1068?","router":"author, by hand","voices":[{"agent":"author","kind":"author","representation":"The engine is visible in the opening bars.","verbatim":false},{"agent":"Claude","kind":"model","representation":"Plausible, but not checked against the score.","verbatim":false}],"evidence":[{"kind":"score","ref":"Chopin Op. 28 No. 4","checked":false}],"status":"hypothesis","tests":[{"falsifier":"A bar-by-bar score reading in which the turnaround does not occupy a ii-V-I slot or lead into one.","state":"not_run"}],"supersedes":[],"collisions":[],"allocation":{"decision":"audit","resource":"score-level audit","by":"author"},"next_prompt":"Run the score-level audit."}
+{"event_id":"orchestrator-critique-2026-12-02","date":"2026-12-02","page_anchor":"#orchestrator","prompt":"What is the orchestrator in index.html doing, and where must it evolve?","router":"author, by hand, to ChatGPT, then archived with a Claude comment","voices":[{"agent":"ChatGPT","kind":"model","representation":"Archive is strong, epistemic engine emerging, execution engine early; make the event-stream explicit as a machine-readable record.","verbatim":true},{"agent":"Claude","kind":"model","representation":"Section 5 is the real critique. The JSON template needs a fixed status vocabulary, a test field, a supersedes pointer, and lists of voices.","verbatim":false}],"evidence":[{"kind":"page_section","ref":"#orchestrator","checked":true}],"status":"open","tests":[{"falsifier":"A self-routing run in which the router picks agents no better than the author's hand routing on the same prompts.","state":"not_run"}],"supersedes":[],"collisions":[],"allocation":{"decision":"pursue","resource":"first ten events written into events.ndjson","by":"author"},"next_prompt":"Can the stream route itself, recruit agents, preserve disagreements, test representations, and allocate the next unit of attention?"}</code></pre>
+
 </main>
 <footer>Pentadic, rotating once per 120 seconds. Next up: the Air or Chopin?</footer>
 
