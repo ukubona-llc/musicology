@@ -2683,6 +2683,56 @@ details.fold>summary{cursor:pointer;font:600 14px system-ui,sans-serif;color:var
   </ol>
   <p style="font:14px system-ui,sans-serif;color:var(--mut)">Written by Claude (Sonnet 5.5), 7 December 2026, at the author&#8217;s direction. The fractal reading, the II and IV entries in the Hassabis column and their interpretation are the author&#8217;s. The neurology table, the conditioning column and the notes are Claude&#8217;s.</p>
 
+  <h3>Addendum, 7 December 2026: k=1.5, a home for the 20 W brain</h3>
+  <p>Added under the append-only rule. The occupant&#8217;s own pentad above gave stage V as &#8220;metabolic or budgetary&#8221;. The author names that slot <b>k=1.5</b>, metabolism, and puts the brain there: a carbon-based network running on about 20 W<sup>9</sup>. His claim is that every effort to build silicon representations of carbon networks runs into its hard constraint on long-horizon tasks at exactly this slot. The <a href="#flows">Flows</a> tab&#8217;s 20 W principal now has an address.</p>
+
+  <h3>The occupant, indexed</h3>
+  <div class="scroll"><table>
+    <tr><th>Index</th><th>Aspect</th><th>In the brain</th><th>Status</th></tr>
+    <tr><td><b>1.1</b></td><td>Sensory</td><td>Afferent input</td><td>The author&#8217;s</td></tr>
+    <tr><td><b>1.2</b></td><td>Cognitive</td><td>Integration</td><td>The author&#8217;s</td></tr>
+    <tr><td><b>1.3</b></td><td>Behavioural</td><td>Efferent output</td><td>The author&#8217;s</td></tr>
+    <tr><td><b>1.4</b></td><td>Relational</td><td>Reafference: other people and the world answer back</td><td>Proposed in session</td></tr>
+    <tr><td><b>1.5</b></td><td>Metabolic</td><td><b>About 20 W</b>, sustained for decades</td><td>The author&#8217;s placement, and the update in this addendum</td></tr>
+  </table></div>
+  <p>This also fixes the letter-<i>k</i> problem flagged in the audit above. The nested index 1.1 to 1.5 keeps the occupant&#8217;s own pentad apart from the ladder <i>k</i>=1 to 5.</p>
+
+  <h3>Carbon against silicon, stage by stage</h3>
+  <div class="scroll"><table>
+    <tr><th>Stage</th><th>Carbon: the brain</th><th>Silicon: the LLM</th><th>What it costs over a long horizon</th></tr>
+    <tr><td><b>I</b></td><td>A continuous, embodied stream</td><td>Data or a simulator</td><td>Silicon has to be fed. Carbon is already immersed.</td></tr>
+    <tr><td><b>II</b></td><td>Sparse, event-driven spikes</td><td>Tokens and dense matrix multiplication</td><td>Every token is paid for, including the ones that carry nothing</td></tr>
+    <tr><td><b>III</b></td><td>About 86 billion neurons<sup>10</sup></td><td>Parameters, in the hundreds of billions and more</td><td>Comparable scale, so size is not the gap</td></tr>
+    <tr><td><b>IV</b></td><td>A lifetime of collisions in the street</td><td>A training cutoff and episodes that end</td><td>Silicon stops colliding when the episode or the context window closes</td></tr>
+    <tr><td><b>V &#183; 1.5</b></td><td><b>About 20 W</b>, with sleep to consolidate</td><td>About 700 W for one accelerator<sup>11</sup>, and clusters of thousands</td><td><b>The hard constraint.</b> One accelerator draws about 35 brains&#8217; worth of power, and the cost of a task grows with its horizon</td></tr>
+  </table></div>
+  <div class="card"><b>The claim in one line.</b> On I to IV silicon can match or outrun carbon. Allocation is where it loses: the brain carries a decades-long horizon on 20 W, and silicon has to pay for every step of its horizon in watts and tokens. So the long-horizon problem sits at <i>k</i>=1.5, metabolism, not at <i>k</i>=1.2, cognition.</div>
+
+  <h3>Audit</h3>
+  <div class="three">
+    <div><b>Energy is one constraint among several</b>Long-horizon failures in today&#8217;s models also come from memory that does not persist, errors that compound over many steps, and credit that is hard to assign over long delays. The 20 W figure shows that the bound is not set by physics. It does not show that watts are the only bound. The metabolic reading is strongest when &#8220;budget&#8221; covers tokens, memory and attention as well as joules.</div>
+    <div><b>The brain does not do it alone</b>No human carries a century-long horizon on 20 W. It is handed off to writing, institutions and families, that is, to <i>k</i>&#8805;2 and to &#915;. So the carbon side of the comparison quietly includes the milieu. A fair silicon comparison should count its external memory and tools too.</div>
+    <div><b>The slot is consistent</b>Putting metabolism at 1.5 makes the occupant&#8217;s V a budget, which is the first argument of the outer V: Allocation(Budget<sub>t</sub>, &#8230;). It is the same self-similarity as the fractal table, now inside the occupant.</div>
+  </div>
+
+  <h3>For client-facing apps</h3>
+  <div class="scroll"><table>
+    <tr><th>Stage</th><th>Design question</th></tr>
+    <tr><td><b>I</b></td><td>What does the app sense without asking the person to type?</td></tr>
+    <tr><td><b>II</b></td><td>What gets tokenized, and what is lost in tokenizing it?</td></tr>
+    <tr><td><b>III</b></td><td>What does the person actually do differently?</td></tr>
+    <tr><td><b>IV</b></td><td>Where do other people and the world answer back?</td></tr>
+    <tr><td><b>V &#183; 1.5</b></td><td>What does it cost the person, in attention and energy, to keep going for months? An app that spends their 20 W freely will not reach a long horizon.</td></tr>
+  </table></div>
+
+  <h3>Notes, continued</h3>
+  <ol start="9" style="font:14px/1.5 system-ui,sans-serif;color:var(--mut)">
+    <li>About 20 W, roughly a fifth of the body&#8217;s resting energy use: M. E. Raichle and D. A. Gusnard, &#8220;Appraising the brain&#8217;s energy budget&#8221;, <i>PNAS</i> (2002).</li>
+    <li>F. A. C. Azevedo et al., &#8220;Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain&#8221;, <i>J. Comp. Neurol.</i> (2009): about 86 billion neurons.</li>
+    <li>NVIDIA lists the H100 SXM at up to 700 W thermal design power. 700 &#247; 20 = 35. This is one chip, before cooling and the rest of the data centre.</li>
+  </ol>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Written by Claude (Sonnet 5.5), 7 December 2026, at the author&#8217;s direction. The placement of the brain at k=1.5 and the long-horizon claim are the author&#8217;s. The comparison table, the audit and the design questions are Claude&#8217;s.</p>
+
 </main>
 <footer>Pentadic, rotating once per 120 seconds. Next up: the Air or Chopin?</footer>
 
