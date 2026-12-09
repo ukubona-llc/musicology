@@ -25,7 +25,7 @@ button.ic:hover{border-color:var(--acc)}
 .waffle{display:grid;grid-template-columns:repeat(3,6px);gap:4px}
 .waffle i{width:6px;height:6px;border-radius:2px;background:var(--fg)}
 #menu{position:absolute;top:48px;right:0;width:260px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:none;grid-template-columns:repeat(3,1fr);gap:6px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
-#menu.open{display:grid}
+#menu.open{display:grid;max-height:calc(100vh - 80px - env(safe-area-inset-top,0px));max-height:calc(100dvh - 80px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;align-content:start;grid-auto-rows:min-content}
 #menu a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border-radius:10px;text-decoration:none;color:var(--fg);font:12px system-ui,sans-serif;text-align:center}
 #menu a:hover{background:var(--bg)}
 #menu a span{font-size:22px}
