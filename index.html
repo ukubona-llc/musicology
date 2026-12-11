@@ -168,6 +168,7 @@ svg .ar{stroke:var(--acc);fill:none;stroke-width:2}
       <a href="#burry"><span>📉</span>Burry v Nvidia</a>
       <a href="#bobi"><span>📡</span>Bobi Wine</a>
       <a href="#dreams"><span>🌙</span>Dreams</a>
+      <a href="#human"><span>📜</span>Human</a>
     </nav>
   </div>
 </header>
@@ -6112,6 +6113,53 @@ document.querySelectorAll("#yc .ycbtn button").forEach(function(b){b.onclick=fun
   </div>
 
   <p style="font:14px/1.5 system-ui,sans-serif;color:var(--mut)"><b>Status:</b> described, not audited. The carbon-LLM model is the author’s metaphor; the neuroscience cited is general findings, not a reading of this one brain.</p>
+
+  <h2 id="human">Human: Nietzsche&#8217;s first five aphorisms as Pure muSoga</h2>
+  <p>Added 11 December 2026. The author noticed that the opening five aphorisms of <i>Human, All-Too-Human</i> (1878), the book whose §5 anchors the <a href="#dreams">Dreams</a> tab, seem to run through the five operators in order. Claude drafted the mapping and a critique; the author corrected operator IV from &#8220;Gaming&#8221; to <b>Games</b>, read as real collisions between physics and metaphysics, and V as the allocation of whatever survives them. The table below is the corrected version.</p>
+  <div class="card"><b>The finding in one line.</b> §§1&#8211;5 run origin &#8594; history &#8594; method &#8594; collision &#8594; survival, and the survivor in §5 is metaphysics, which keeps the ground wherever physics is absent or not compelling. Dreams are still such ground.</div>
+
+  <h3>Figure. Aphorisms 1&#8211;5 as I&#8594;V&#8594;I&#8242;</h3>
+  <figure class="twfig">
+    <svg viewBox="0 0 820 230" role="img" aria-label="Nietzsche's aphorisms one to five mapped to prompt, routing, scaling, games and allocation">
+      <defs><marker id="hua" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--acc)"/></marker></defs>
+      <rect class="bx" x="6" y="20" width="148" height="140" rx="10"/><text class="ttl" x="18" y="44">I · Prompt</text><text x="18" y="70">§1 Chemistry</text><text x="18" y="90">of Ideas</text><text class="sm" x="18" y="116">opposite from</text><text class="sm" x="18" y="132">opposite?</text>
+      <rect class="bx" x="170" y="20" width="148" height="140" rx="10"/><text class="ttl" x="182" y="44">II · Routing</text><text x="182" y="70">§2 Inherited</text><text x="182" y="90">Faults</text><text class="sm" x="182" y="116">endpoint mistaken</text><text class="sm" x="182" y="132">for source</text>
+      <rect class="bxd" x="334" y="20" width="148" height="140" rx="10"/><text class="ttl" x="346" y="44">III · Scaling k</text><text x="346" y="70">§3 Unpretentious</text><text x="346" y="90">Truths</text><text class="sm" x="346" y="116">individuals →</text><text class="sm" x="346" y="132">mankind</text>
+      <rect class="bx" x="498" y="20" width="148" height="140" rx="10"/><text class="ttl" x="510" y="44">IV · Games</text><text x="510" y="70">§4 Astrology</text><text x="510" y="90">and the Like</text><text class="sm" x="510" y="116">physics collides</text><text class="sm" x="510" y="132">with metaphysics</text>
+      <rect class="bx" x="662" y="20" width="148" height="140" rx="10"/><text class="ttl" x="674" y="44">V · Allocation</text><text x="674" y="70">§5 Dreams</text><text x="674" y="90"> </text><text class="sm" x="674" y="116">two worlds; the</text><text class="sm" x="674" y="132">survivor allocated</text>
+      <path class="ar" d="M154 90H168M318 90H332M482 90H496M646 90H660" marker-end="url(#hua)"/>
+      <path class="ar" d="M736 160V200H80V164" marker-end="url(#hua)"/><text class="sm" x="300" y="218">V → I′: the dream becomes the prompt for metaphysics, spirits, gods</text>
+    </svg>
+    <figcaption>Solid: a strong fit. Dashed: the weakest row (III). Row IV is the author&#8217;s correction.</figcaption>
+  </figure>
+
+  <h3>Table. The mapping, graded</h3>
+  <div class="scroll"><table>
+    <tr><th>Operator</th><th>Aphorism</th><th>Why it fits</th><th>Fit</th></tr>
+    <tr><td><b>I</b> Prompt</td><td>§1 Chemistry of Ideas and Sensations</td><td>A question of origin: how can anything spring from its opposite? Nietzsche&#8217;s answer is that the base material survives, &#8220;almost evaporated&#8221;, in the refined product: the prompt persists in the output.</td><td>Strong</td></tr>
+    <tr><td><b>II</b> Routing</td><td>§2 Inherited Faults of Philosophers</td><td>Philosophers take the endpoint (the latest variety of man) for the source and skip the path that made it. &#8220;Historical sense&#8221; is the demand to trace the route.</td><td>Strong</td></tr>
+    <tr><td><b>III</b> Scaling</td><td>§3 Appreciation of Unpretentious Truths</td><td>Moves from &#8220;single individuals&#8221; to &#8220;the whole of mankind&#8221;, and from symbol-spinning ages to strict method across centuries: an occupant-to-milieu climb.</td><td>Moderate</td></tr>
+    <tr><td><b>IV</b> Games</td><td>§4 Astrology and the Like</td><td>The firmament against the man who thinks it turns around him: a real collision of physics and metaphysics, which astronomy won. The losing side keeps playing in morality and religion, where what a man holds at heart is taken for &#8220;the essence and heart of things&#8221;.</td><td>Strong (author&#8217;s reading)</td></tr>
+    <tr><td><b>V</b> Allocation</td><td>§5 Misunderstanding of Dreams</td><td>The dream divides the world in two, soul and body, this world and a second. Metaphysics is allocated the ground physics has not taken; then V &#8594; I&#8242;, the dream becomes the prompt for spirits and gods.</td><td>Strong</td></tr>
+  </table></div>
+
+  <h3>Discussion</h3>
+  <p>The author&#8217;s correction does more than rename a row. &#8220;Gaming&#8221; reads §4 as one agent rigging a reading in his own favour, a psychological claim. &#8220;Games&#8221; reads it as a contest between two explanatory systems with a result: astrology met astronomy and lost the firmament. That makes IV the place where physics and metaphysics actually collide, and V the ledger of what each side keeps afterwards.</p>
+  <p>On that reading §5 is the right V. Metaphysics survives where physics is absent or not compelling, and dreams are the standing example: why we dream, and why the dream feels like a second actual world, still lack an explanation that settles the matter for neuroscience or medicine. Nietzsche locates the origin of metaphysics in exactly that gap, and in 2026 the gap is narrower but open. The <a href="#dreams">Dreams</a> tab&#8217;s question, &#8220;what is real?&#8221;, is the same allocation asked by one man on one stormy night.</p>
+  <p>The arc also matches the book&#8217;s own method. §1 announces a &#8220;chemistry&#8221; of ideas and §2 demands historical philosophising; §§3&#8211;5 then apply it, ending on the oldest error the method has to explain. Origin, history, method, collision, survival: read that way the opening is a deliberate argument, not five loose notes.</p>
+
+  <h3>Critique</h3>
+  <div class="turn cl"><b class="who">Claude</b>
+  <p><b>Row III is the weak joint.</b> §3 is about valuing durable truths over dazzling errors; the individual-to-mankind climb is there, but it is a sentence, not the aphorism&#8217;s point. If a reader can move §3 to another slot without loss, the order is not carrying evidence at that row.</p>
+  <p><b>The corrected row IV is stronger than mine, with one caveat.</b> The collision Nietzsche describes is partly won and partly not: astronomy took the sky, but §4&#8217;s real target is moral and religious sentiment, which he says belongs &#8220;only to the surface of things&#8221;. There the game has no referee yet, which is the condition for V&#8217;s allocation. That is a feature of the mapping, not a flaw, but the table should say the game is unfinished.</p>
+  <p><b>Nietzsche warns against this exercise.</b> §4&#8217;s astrologer believes the heavens move around his own concerns. A reader with a five-slot grammar finding it in a book&#8217;s first five sections is in the same position. The defence is a test that can fail, below.</p>
+  <p><b>The test.</b> Map §§6&#8211;10, §§11&#8211;15 and further runs blind, ideally by a reader who has not seen this table, and grade each row the same way. If most runs of five fit I&#8211;V as well, the grammar is too loose for the fit to count. If §§1&#8211;5 fit clearly better than later runs, the &#8220;coincidence&#8221; is probably Nietzsche&#8217;s design.</p></div>
+
+  <div class="links">
+    <a href="https://www.gutenberg.org/ebooks/51935" target="_blank" rel="noopener"><b>Human, All-Too-Human</b><small>Project Gutenberg</small></a>
+    <a href="#dreams"><b>Dreams tab</b><small>§5 in use</small></a>
+  </div>
+  <p style="font:14px system-ui,sans-serif;color:var(--mut)">Written 11 December 2026 by Claude (Sonnet 5.5), at the author&#8217;s direction. The observation that §§1&#8211;5 map onto the pentad, the correction of IV to Games as physics&#8211;metaphysics collisions, and the reading of V as metaphysics surviving where physics is absent are the author&#8217;s; the grades, the discussion and the critique are Claude&#8217;s. Status: a reading, not an audit; the test above is not yet run.</p>
 
 </main>
 <footer>Pentadic, rotating once per 120 seconds. Next up: the Air or Chopin?</footer>
